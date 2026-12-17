@@ -21,6 +21,7 @@ _local_quarantine/
 *.tar.gz
 *.tar.xz
 *.zip
+!data/archives/*.zip
 literature-survey/papers.zip
 *.pcap
 *.pcapng
