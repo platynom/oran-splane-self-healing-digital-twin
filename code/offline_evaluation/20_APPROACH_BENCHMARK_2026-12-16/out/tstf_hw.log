@@ -1,0 +1,58 @@
+loaded 24.835071802139282
+TS-TF trained 439445 329068 328
+TS-TF P3 a1_forged_sync
+TS-TF P3 a2_fake_gm
+TS-TF P3 a3_flood
+TS-TF P3 c3_wholesecond
+TS-TF-noMAC trained 439445 329068 39
+TS-TF-noMAC P3 a1_forged_sync
+TS-TF-noMAC P3 a2_fake_gm
+TS-TF-noMAC P3 a3_flood
+TS-TF-noMAC P3 c3_wholesecond
+   protocol       method         heldout           group   cell
+0        P2        TS-TF             NaN  a1_forged_sync  18/18
+1        P2        TS-TF             NaN      a2_fake_gm  18/18
+2        P2        TS-TF             NaN        a3_flood  12/12
+3        P2        TS-TF             NaN   b2_cpu_stress   0/28
+4        P2        TS-TF             NaN  c3_wholesecond  12/12
+5        P2        TS-TF             NaN     null_switch   0/42
+6        P2        TS-TF             NaN       pre-event  0/140
+7        P3        TS-TF  a1_forged_sync  a1_forged_sync  18/18
+8        P3        TS-TF  a1_forged_sync   b2_cpu_stress   0/28
+9        P3        TS-TF  a1_forged_sync     null_switch   0/42
+10       P3        TS-TF  a1_forged_sync       pre-event  0/140
+11       P3        TS-TF      a2_fake_gm      a2_fake_gm  18/18
+12       P3        TS-TF      a2_fake_gm   b2_cpu_stress   0/28
+13       P3        TS-TF      a2_fake_gm     null_switch   0/42
+14       P3        TS-TF      a2_fake_gm       pre-event  0/140
+15       P3        TS-TF        a3_flood        a3_flood  12/12
+16       P3        TS-TF        a3_flood   b2_cpu_stress   0/28
+17       P3        TS-TF        a3_flood     null_switch   0/42
+18       P3        TS-TF        a3_flood       pre-event  1/140
+19       P3        TS-TF  c3_wholesecond   b2_cpu_stress   0/28
+20       P3        TS-TF  c3_wholesecond  c3_wholesecond  11/12
+21       P3        TS-TF  c3_wholesecond     null_switch   0/42
+22       P3        TS-TF  c3_wholesecond       pre-event  0/140
+23       P2  TS-TF-noMAC             NaN  a1_forged_sync  18/18
+24       P2  TS-TF-noMAC             NaN      a2_fake_gm  18/18
+25       P2  TS-TF-noMAC             NaN        a3_flood  12/12
+26       P2  TS-TF-noMAC             NaN   b2_cpu_stress   0/28
+27       P2  TS-TF-noMAC             NaN  c3_wholesecond  12/12
+28       P2  TS-TF-noMAC             NaN     null_switch   0/42
+29       P2  TS-TF-noMAC             NaN       pre-event  0/140
+30       P3  TS-TF-noMAC  a1_forged_sync  a1_forged_sync   0/18
+31       P3  TS-TF-noMAC  a1_forged_sync   b2_cpu_stress   0/28
+32       P3  TS-TF-noMAC  a1_forged_sync     null_switch   0/42
+33       P3  TS-TF-noMAC  a1_forged_sync       pre-event  0/140
+34       P3  TS-TF-noMAC      a2_fake_gm      a2_fake_gm  17/18
+35       P3  TS-TF-noMAC      a2_fake_gm   b2_cpu_stress   0/28
+36       P3  TS-TF-noMAC      a2_fake_gm     null_switch   0/42
+37       P3  TS-TF-noMAC      a2_fake_gm       pre-event  0/140
+38       P3  TS-TF-noMAC        a3_flood        a3_flood  12/12
+39       P3  TS-TF-noMAC        a3_flood   b2_cpu_stress   0/28
+40       P3  TS-TF-noMAC        a3_flood     null_switch   0/42
+41       P3  TS-TF-noMAC        a3_flood       pre-event  0/140
+42       P3  TS-TF-noMAC  c3_wholesecond   b2_cpu_stress   0/28
+43       P3  TS-TF-noMAC  c3_wholesecond  c3_wholesecond   2/12
+44       P3  TS-TF-noMAC  c3_wholesecond     null_switch   0/42
+45       P3  TS-TF-noMAC  c3_wholesecond       pre-event  0/140

@@ -1,0 +1,17 @@
+spoofid|a1_forged_sync_r1_OFF {'v3-any': 1, 'v3-agree': 0, 'v3-persist': 1, 'v3-mtf': 0, 'v3-owl': 1}
+spoofid|a1_forged_sync_r2_OFF {'v3-any': 1, 'v3-agree': 0, 'v3-persist': 1, 'v3-mtf': 0, 'v3-owl': 1}
+spoofid|a1_forged_sync_r3_OFF {'v3-any': 1, 'v3-agree': 0, 'v3-persist': 1, 'v3-mtf': 0, 'v3-owl': 1}
+spoofid|a2_fake_gm_r1_OFF {'v3-any': 1, 'v3-agree': 0, 'v3-persist': 1, 'v3-mtf': 0, 'v3-owl': 1}
+spoofid|a2_fake_gm_r2_OFF {'v3-any': 1, 'v3-agree': 1, 'v3-persist': 1, 'v3-mtf': 1, 'v3-owl': 1}
+spoofid|a2_fake_gm_r3_OFF {'v3-any': 1, 'v3-agree': 0, 'v3-persist': 1, 'v3-mtf': 0, 'v3-owl': 1}
+spoofid|a3_flood_r2_OFF {'v3-any': 1, 'v3-agree': 1, 'v3-persist': 1, 'v3-mtf': 1, 'v3-owl': 1}
+spoofid|c3_wholesecond_r2_OFF {'v3-any': 0, 'v3-agree': 0, 'v3-persist': 0, 'v3-mtf': 0, 'v3-owl': 0}
+spoofmac|c3_wholesecond_r2_OFF {'v3-any': 0, 'v3-agree': 0, 'v3-persist': 0, 'v3-mtf': 0, 'v3-owl': 0}
+worst|a1_forged_sync_r1_OFF {'v3-any': 2, 'v3-agree': 2, 'v3-persist': 1, 'v3-mtf': 2, 'v3-owl': 2}
+worst|a1_forged_sync_r2_OFF {'v3-any': 1, 'v3-agree': 1, 'v3-persist': 1, 'v3-mtf': 1, 'v3-owl': 1}
+worst|a1_forged_sync_r3_OFF {'v3-any': 2, 'v3-agree': 2, 'v3-persist': 1, 'v3-mtf': 2, 'v3-owl': 2}
+worst|a2_fake_gm_r1_OFF {'v3-any': 2, 'v3-agree': 2, 'v3-persist': 1, 'v3-mtf': 2, 'v3-owl': 2}
+worst|a2_fake_gm_r2_OFF {'v3-any': 3, 'v3-agree': 3, 'v3-persist': 1, 'v3-mtf': 3, 'v3-owl': 3}
+worst|a2_fake_gm_r3_OFF {'v3-any': 1, 'v3-agree': 1, 'v3-persist': 1, 'v3-mtf': 1, 'v3-owl': 1}
+worst|a3_flood_r2_OFF {'v3-any': 1, 'v3-agree': 1, 'v3-persist': 1, 'v3-mtf': 1, 'v3-owl': 1}
+worst|c3_wholesecond_r2_OFF {'v3-any': 0, 'v3-agree': 0, 'v3-persist': 0, 'v3-mtf': 0, 'v3-owl': 0}

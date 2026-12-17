@@ -1,0 +1,111 @@
+{
+ "wp1": {
+  "a1_forged_sync": {
+   "rule_full": 0.941,
+   "rule_blind": 0.941,
+   "mtf_blind": 0.785,
+   "owl_blind": 0.785,
+   "hybrid_blind": 0.941,
+   "mtf_control": 0.919,
+   "hybrid_control": 1.0,
+   "n": 270
+  },
+  "a2_fake_gm": {
+   "rule_full": 0.981,
+   "rule_blind": 0.981,
+   "mtf_blind": 0.952,
+   "owl_blind": 0.959,
+   "hybrid_blind": 0.996,
+   "mtf_control": 0.989,
+   "hybrid_control": 1.0,
+   "n": 270
+  },
+  "a3_flood": {
+   "rule_full": 0.8,
+   "rule_blind": 0.0,
+   "mtf_blind": 1.0,
+   "owl_blind": 1.0,
+   "hybrid_blind": 1.0,
+   "mtf_control": 1.0,
+   "hybrid_control": 1.0,
+   "n": 180
+  },
+  "c3_wholesecond": {
+   "rule_full": 0.883,
+   "rule_blind": 0.0,
+   "mtf_blind": 0.0,
+   "owl_blind": 0.0,
+   "hybrid_blind": 0.0,
+   "mtf_control": 0.833,
+   "hybrid_control": 0.95,
+   "n": 180
+  }
+ },
+ "wp2_spoof": {
+  "spoofmac": {
+   "n": 12,
+   "v2": 0,
+   "agree": 10,
+   "any": 10
+  },
+  "spoofid": {
+   "n": 12,
+   "v2": 0,
+   "agree": 3,
+   "any": 10
+  },
+  "worst": {
+   "n": 12,
+   "v2": 0,
+   "agree": 10,
+   "any": 10
+  },
+  "all": {
+   "n": 36,
+   "agree": 23,
+   "any": 30
+  },
+  "excl_c3": {
+   "n": 30,
+   "agree": 23,
+   "any": 30
+  }
+ },
+ "wp2_false": {
+  "replay_distinct_benign_h": 2.5,
+  "replay_false_actions": 0,
+  "owl_overnight_h": 11.3,
+  "overnight_false": 5,
+  "total_benign_h": 13.8,
+  "rate_per_24h": 8.7,
+  "H2": "not supported as pre-registered"
+ },
+ "wp6": {
+  "status": "UNVALIDATED",
+  "gate_pass": 0.56,
+  "ok_regime": "a1/a3/benign/null_switch",
+  "bad": "a2 over-predicted ~4.4e9ns vs measured ~<6e6; c3 under-predicted"
+ },
+ "wp4_insider": {
+  "INS_RAMP": {
+   "rule": 0,
+   "mtf": 0,
+   "owl": 0
+  },
+  "DELAY_ASYM": {
+   "rule": 0,
+   "mtf": 0,
+   "owl": 0
+  },
+  "port_binding": "passes (no MAC spoof)",
+  "note": "all layers miss insider/on-path at tested magnitude"
+ },
+ "measured_harm_ns": {
+  "a1": 870000000.0,
+  "a2_OFF": 5700000.0,
+  "a3": 140000.0,
+  "c3_OFF": 9800000.0,
+  "benign": 130000.0
+ },
+ "n_replays": 73
+}

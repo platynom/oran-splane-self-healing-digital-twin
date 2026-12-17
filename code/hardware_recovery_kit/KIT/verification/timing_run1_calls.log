@@ -1,0 +1,70 @@
+1796980124.481958705 pc3 lab.sh slave lo
+1796980124.485090503 pc1 lab.sh capture enp107s0
+1796980124.485825721 pc2 lab.sh gm eno1
+1796980124.487571865 pc3 lab.sh pmclog
+1796980124.490261492 pc2 lab.sh pmclog
+1796980124.492546261 pc3 lab.sh hostlog lo
+1796980124.495674368 pc1 lab.sh hostlog enp107s0
+1796980124.497874328 pc2 lab.sh hostlog eno1
+1796980124.514634376 ptp4l -f /tmp/tt1/pc4/oran_lab/pc4_standby.cfg -i enp3s0 -m
+1796980124.577443264 pc3 lab.sh mark b3_gm_failover_r1_ON_start benign 
+1796980124.581396431 pc2 lab.sh mark b3_gm_failover_r1_ON_start benign 
+1796980124.628426916 pc1 lab.sh mark b3_gm_failover_r1_ON_start benign 
+1796980140.532989256 pc3 lab.sh mark b3_gm_failover_r1_ON_inj_start benign 
+1796980140.539963036 pc3 lab.sh status
+1796980140.553153349 pc2 lab.sh mark b3_gm_failover_r1_ON_inj_start benign 
+1796980140.554337194 pc1 lab.sh mark b3_gm_failover_r1_ON_inj_start benign 
+1796980140.562184241 pc2 lab.sh stop
+1796980146.533105766 pc3 lab.sh mark b3_gm_failover_r1_ON_inj_end benign 
+1796980146.540550895 pc3 lab.sh status
+1796980146.546164878 pc2 lab.sh gm eno1
+1796980146.554248093 pc2 lab.sh pmclog
+1796980146.558290314 pc2 lab.sh hostlog eno1
+1796980146.558579845 pc1 lab.sh mark b3_gm_failover_r1_ON_inj_end benign 
+1796980146.568480694 pc2 lab.sh mark b3_gm_failover_r1_ON_inj_end benign 
+1796980152.545808526 pc2 lab.sh mark b3_gm_failover_r1_ON_end benign 
+1796980152.548986040 pc1 lab.sh mark b3_gm_failover_r1_ON_end benign 
+1796980152.747480153 pc3 lab.sh mark b3_gm_failover_r1_ON_end benign 
+1796980154.540445306 pc3 lab.sh mark b3b_unplanned_failover_r1_OFF_start benign 
+1796980154.560589198 pc2 lab.sh mark b3b_unplanned_failover_r1_OFF_start benign 
+1796980154.575616829 pc1 lab.sh mark b3b_unplanned_failover_r1_OFF_start benign 
+1796980170.531843895 pc3 lab.sh mark b3b_unplanned_failover_r1_OFF_inj_start benign 
+1796980170.538272701 pc3 lab.sh status
+1796980170.547295725 pc2 lab.sh mark b3b_unplanned_failover_r1_OFF_inj_start benign 
+1796980170.555169586 pc2 lab.sh stop
+1796980170.557577528 pc1 lab.sh mark b3b_unplanned_failover_r1_OFF_inj_start benign 
+1796980170.593008750 ptp4l -f /tmp/tt1/pc4/oran_lab/pc4_standby.cfg -i enp3s0 -m
+1796980176.537595746 pc3 lab.sh mark b3b_unplanned_failover_r1_OFF_inj_end benign 
+1796980176.552532495 pc1 lab.sh mark b3b_unplanned_failover_r1_OFF_inj_end benign 
+1796980176.551258303 pc3 lab.sh status
+1796980176.556461027 pc2 lab.sh gm eno1
+1796980176.561592429 pc2 lab.sh pmclog
+1796980176.564708920 pc2 lab.sh hostlog eno1
+1796980176.574690416 pc2 lab.sh mark b3b_unplanned_failover_r1_OFF_inj_end benign 
+1796980182.544547573 pc2 lab.sh mark b3b_unplanned_failover_r1_OFF_end benign 
+1796980182.551294350 pc1 lab.sh mark b3b_unplanned_failover_r1_OFF_end benign 
+1796980182.601860251 ptp4l -f /tmp/tt1/pc4/oran_lab/pc4_standby.cfg -i enp3s0 -m
+1796980182.615494421 pc2 lab.sh mark b4_cable_pull_r1_ON_start benign 
+1796980182.628262804 pc1 lab.sh mark b4_cable_pull_r1_ON_start benign 
+1796980182.747867311 pc3 lab.sh mark b3b_unplanned_failover_r1_OFF_end benign 
+1796980182.802844219 pc3 lab.sh mark b4_cable_pull_r1_ON_start benign 
+1796980198.584541557 pc2 lab.sh mark b4_cable_pull_r1_ON_inj_start benign 
+1796980198.598281861 pc1 lab.sh mark b4_cable_pull_r1_ON_inj_start benign 
+1796980198.790392697 pc3 lab.sh mark b4_cable_pull_r1_ON_inj_start benign 
+1796980203.770902353 pc3 lab.sh status
+1796980204.586578479 pc2 lab.sh mark b4_cable_pull_r1_ON_inj_end benign 
+1796980204.602464865 pc1 lab.sh mark b4_cable_pull_r1_ON_inj_end benign 
+1796980204.791038975 pc3 lab.sh mark b4_cable_pull_r1_ON_inj_end benign 
+1796980204.798791500 pc3 lab.sh status
+1796980210.586689172 pc2 lab.sh mark b4_cable_pull_r1_ON_end benign 
+1796980210.596823519 pc1 lab.sh mark b4_cable_pull_r1_ON_end benign 
+1796980210.613855270 pc2 lab.sh mark run1_end baseline 
+1796980210.617350517 pc2 lab.sh stop
+1796980210.620524623 pc2 lab.sh pack
+1796980210.620666338 pc1 lab.sh mark run1_end baseline 
+1796980210.624035022 pc1 lab.sh stop
+1796980210.627432491 pc1 lab.sh pack
+1796980211.004491865 pc3 lab.sh mark b4_cable_pull_r1_ON_end benign 
+1796980211.034337792 pc3 lab.sh mark run1_end baseline 
+1796980211.038155146 pc3 lab.sh stop
+1796980211.041827735 pc3 lab.sh pack

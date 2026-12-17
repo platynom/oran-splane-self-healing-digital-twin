@@ -1,0 +1,46 @@
+                   RULE v4 RULE v4 + learned OWL
+day grp                                         
+R2  a1_forged_sync   18/18                 18/18
+    a2_fake_gm       18/18                 18/18
+    a3_flood          0/12                 12/12
+    b2_cpu_stress     0/28                  0/28
+    c3_wholesecond   12/12                 12/12
+    null_switch       0/42                  0/42
+    pre-event        0/140                 0/140
+S2  a1_forged_sync     9/9                   9/9
+    a2_fake_gm         9/9                   9/9
+    a3_flood           0/9                8/9 U1
+    b2_cpu_stress     0/14               0/14 U1
+    c2_malformed       9/9                   9/9
+    c3_wholesecond     9/9                   9/9
+    null_switch       0/42               0/42 U1
+    overnight        0/966              0/966 U6
+    pre-event        0/105                 0/105
+software RULE v3 + learned OWL: attack act 0.999 esc 0.001 silent 0.000 | benign falseACT 0.266 esc 0.244
+scen
+A1_rogue_master       1.00/0.00
+A2_sync_spoof         1.00/0.00
+A3_replay             1.00/0.00
+A5_dos_flood          1.00/0.00
+A8_rogue_bc           1.00/0.00
+B2_gm_failover        0.00/0.00
+B3_pdv_congestion     0.04/0.96
+B7_topology_change    0.03/0.01
+B_bc_replacement      1.00/0.00
+C1_removal            0.99/0.01
+C2_malformed          1.00/0.00
+C3_wholesecond        1.00/0.00
+software RULE v6 + learned OWL: attack act 0.999 esc 0.001 silent 0.000 | benign falseACT 0.034 esc 0.258
+scen
+A1_rogue_master       1.00/0.00
+A2_sync_spoof         1.00/0.00
+A3_replay             1.00/0.00
+A5_dos_flood          1.00/0.00
+A8_rogue_bc           1.00/0.00
+B2_gm_failover        0.00/0.00
+B3_pdv_congestion     0.04/0.96
+B7_topology_change    0.03/0.01
+B_bc_replacement      0.07/0.06
+C1_removal            0.99/0.01
+C2_malformed          1.00/0.00
+C3_wholesecond        1.00/0.00

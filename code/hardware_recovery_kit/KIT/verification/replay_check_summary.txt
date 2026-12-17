@@ -1,0 +1,24 @@
+('run1', 'a1_forged_sync') {'slices': 3, 'with_ACT': 0, 'with_ESC': 3, 'evals': 1764}
+('run1', 'a2_fake_gm') {'slices': 3, 'with_ACT': 0, 'with_ESC': 3, 'evals': 1764}
+('run1', 'b2_cpu_stress_') {'slices': 1, 'with_ACT': 0, 'with_ESC': 0, 'evals': 588}
+('run1', 'leadin_') {'slices': 1, 'with_ACT': 0, 'with_ESC': 0, 'evals': 888}
+('run1', 'null_switch') {'slices': 3, 'with_ACT': 0, 'with_ESC': 0, 'evals': 1764}
+('run1', 'overnight') {'slices': 69, 'with_ACT': 0, 'with_ESC': 1, 'evals': 40572}
+('run2', 'a1_forged_sync') {'slices': 3, 'with_ACT': 3, 'with_ESC': 0, 'evals': 1764}
+('run2', 'a2_fake_gm') {'slices': 3, 'with_ACT': 3, 'with_ESC': 0, 'evals': 1764}
+('run2', 'a3_flood') {'slices': 3, 'with_ACT': 3, 'with_ESC': 0, 'evals': 1764}
+('run2', 'b2_cpu_stress_') {'slices': 1, 'with_ACT': 0, 'with_ESC': 0, 'evals': 588}
+('run2', 'c2_malformed') {'slices': 3, 'with_ACT': 0, 'with_ESC': 3, 'evals': 1764}
+('run2', 'c3_wholesecond') {'slices': 3, 'with_ACT': 0, 'with_ESC': 3, 'evals': 1764}
+('run2', 'leadin_') {'slices': 1, 'with_ACT': 0, 'with_ESC': 0, 'evals': 888}
+('run2', 'null_switch') {'slices': 3, 'with_ACT': 0, 'with_ESC': 0, 'evals': 1764}
+('run2', 'overnight') {'slices': 69, 'with_ACT': 0, 'with_ESC': 1, 'evals': 40572}
+ACT run2 a1_forged_sync_r1_ 8c:dc:d4:54:1d:1f@309.0s
+ACT run2 a1_forged_sync_r2_ 8c:dc:d4:54:1d:1f@309.0s
+ACT run2 a1_forged_sync_r3_ 8c:dc:d4:54:1d:1f@309.0s
+ACT run2 a2_fake_gm_r1_ 8c:dc:d4:54:1d:1f@309.0s
+ACT run2 a2_fake_gm_r2_ 8c:dc:d4:54:1d:1f@309.0s
+ACT run2 a2_fake_gm_r3_ 8c:dc:d4:54:1d:1f@309.0s
+ACT run2 a3_flood_r1_ 8c:dc:d4:54:1d:1f@309.0s
+ACT run2 a3_flood_r2_ 8c:dc:d4:54:1d:1f@309.0s
+ACT run2 a3_flood_r3_ 8c:dc:d4:54:1d:1f@309.0s

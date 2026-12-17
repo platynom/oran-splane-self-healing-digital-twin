@@ -1,0 +1,1 @@
+17 Dec 2026: deck/build_v11.js updated (slide 14 TIMESAFE line, see 06_Worklet/ERRATA_2026-12-17.md); paper/make_fig_offline.py added (paper v2.1 Fig. 6; data in 24_OFFLINE_HYBRID_HEALING_2026-12-16/hybrid_code_and_results.zip). All code and outputs of the offline evaluations are in project folders 20-24, not duplicated here.

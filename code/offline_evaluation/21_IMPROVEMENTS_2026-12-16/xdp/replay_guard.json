@@ -1,0 +1,218 @@
+[
+ {
+  "session": "R2",
+  "group": "a1_forged_sync",
+  "kind": "attack",
+  "frames": 22950,
+  "L2_drop": 0,
+  "L1+L2_drop": 22950
+ },
+ {
+  "session": "R2",
+  "group": "a1_forged_sync",
+  "kind": "legit",
+  "frames": 50835,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "R2",
+  "group": "a2_fake_gm",
+  "kind": "attack",
+  "frames": 28524,
+  "L2_drop": 5732,
+  "L1+L2_drop": 28524
+ },
+ {
+  "session": "R2",
+  "group": "a2_fake_gm",
+  "kind": "legit",
+  "frames": 51529,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "R2",
+  "group": "a3_flood",
+  "kind": "attack",
+  "frames": 771254,
+  "L2_drop": 0,
+  "L1+L2_drop": 771254
+ },
+ {
+  "session": "R2",
+  "group": "a3_flood",
+  "kind": "legit",
+  "frames": 805260,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "R2",
+  "group": "b2_cpu_stress",
+  "kind": "legit",
+  "frames": 86138,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "R2",
+  "group": "c3_wholesecond",
+  "kind": "attack",
+  "frames": 1919,
+  "L2_drop": 1919,
+  "L1+L2_drop": 1919
+ },
+ {
+  "session": "R2",
+  "group": "c3_wholesecond",
+  "kind": "legit",
+  "frames": 34379,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "R2",
+  "group": "leadin",
+  "kind": "legit",
+  "frames": 64446,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "R2",
+  "group": "null_switch",
+  "kind": "legit",
+  "frames": 129191,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "R2",
+  "group": "pre-event",
+  "kind": "legit",
+  "frames": 430842,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "a1_forged_sync",
+  "kind": "attack",
+  "frames": 11482,
+  "L2_drop": 0,
+  "L1+L2_drop": 11482
+ },
+ {
+  "session": "S2",
+  "group": "a1_forged_sync",
+  "kind": "legit",
+  "frames": 24945,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "a2_fake_gm",
+  "kind": "attack",
+  "frames": 14270,
+  "L2_drop": 2868,
+  "L1+L2_drop": 14270
+ },
+ {
+  "session": "S2",
+  "group": "a2_fake_gm",
+  "kind": "legit",
+  "frames": 25762,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "a3_flood",
+  "kind": "attack",
+  "frames": 579209,
+  "L2_drop": 0,
+  "L1+L2_drop": 579209
+ },
+ {
+  "session": "S2",
+  "group": "a3_flood",
+  "kind": "legit",
+  "frames": 605075,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "b2_cpu_stress",
+  "kind": "legit",
+  "frames": 43196,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "c2_malformed",
+  "kind": "attack",
+  "frames": 2875,
+  "L2_drop": 2875,
+  "L1+L2_drop": 2875
+ },
+ {
+  "session": "S2",
+  "group": "c2_malformed",
+  "kind": "legit",
+  "frames": 25847,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "c3_wholesecond",
+  "kind": "attack",
+  "frames": 1438,
+  "L2_drop": 1438,
+  "L1+L2_drop": 1438
+ },
+ {
+  "session": "S2",
+  "group": "c3_wholesecond",
+  "kind": "legit",
+  "frames": 25819,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "leadin",
+  "kind": "legit",
+  "frames": 64507,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "null_switch",
+  "kind": "legit",
+  "frames": 155398,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "overnight",
+  "kind": "legit",
+  "frames": 2972859,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ },
+ {
+  "session": "S2",
+  "group": "pre-event",
+  "kind": "legit",
+  "frames": 388217,
+  "L2_drop": 0,
+  "L1+L2_drop": 0
+ }
+]

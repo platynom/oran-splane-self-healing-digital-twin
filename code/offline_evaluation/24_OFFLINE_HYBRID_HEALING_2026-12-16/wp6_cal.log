@@ -1,0 +1,55 @@
+a1_forged_sync_r1_OFF
+a1_forged_sync_r1_ON
+a1_forged_sync_r2_OFF
+a1_forged_sync_r2_ON
+a1_forged_sync_r3_OFF
+a1_forged_sync_r3_ON
+a2_fake_gm_r1_OFF
+a2_fake_gm_r1_ON
+a2_fake_gm_r2_OFF
+a2_fake_gm_r2_ON
+a2_fake_gm_r3_OFF
+a2_fake_gm_r3_ON
+a3_flood_r1_ON
+a3_flood_r2_OFF
+a3_flood_r2_ON
+a3_flood_r3_ON
+b2_cpu_stress_r1_ON
+b2_cpu_stress_r2_ON
+c3_wholesecond_r1_ON
+c3_wholesecond_r2_OFF
+c3_wholesecond_r2_ON
+c3_wholesecond_r3_ON
+null_switch_r1_ON
+null_switch_r2_ON
+null_switch_r3_ON
+               gate_protocol  gate_category_uncal
+utc_timescale                                    
+False                   0.56                 0.48
+True                    0.56                 0.48
+                    trial    meas_peak    model_peak  meas_uncal  model_uncal  gate_protocol  gate_category_uncal
+0   a1_forged_sync_r1_OFF  871642485.0  1.132314e+09    0.871795     0.991453           True                 True
+2    a1_forged_sync_r1_ON  621698378.0  1.199937e+09    0.008621     1.000000           True                False
+4   a1_forged_sync_r2_OFF  457488847.0  8.333950e+08    0.923077     0.965812           True                 True
+6    a1_forged_sync_r2_ON      64737.0  9.442274e+08    0.008547     0.974359          False                False
+8   a1_forged_sync_r3_OFF  409858469.0  6.884977e+08    0.914530     0.948718           True                 True
+10   a1_forged_sync_r3_ON  375970530.0  7.392752e+08    0.017094     0.957265           True                False
+12      a2_fake_gm_r1_OFF     798798.0  4.428040e+09    0.931624     0.435897          False                False
+14       a2_fake_gm_r1_ON      79150.0  4.393261e+09    0.017094     0.444444          False                False
+16      a2_fake_gm_r2_OFF    3035357.0  4.439655e+09    0.923077     0.427350          False                False
+18       a2_fake_gm_r2_ON      84697.0  4.544976e+09    0.017094     0.401709          False                False
+20      a2_fake_gm_r3_OFF    5679013.0  4.556669e+09    0.931624     0.410256          False                False
+22       a2_fake_gm_r3_ON      74085.0  4.615133e+09    0.008547     0.393162          False                False
+24         a3_flood_r1_ON      76490.0  1.212123e+05    0.000000     0.000000           True                 True
+26        a3_flood_r2_OFF     139422.0  1.256381e+05    0.118644     0.000000           True                 True
+28         a3_flood_r2_ON      75076.0  1.217765e+05    0.000000     0.000000           True                 True
+30         a3_flood_r3_ON      87994.0  7.589445e+04    0.000000     0.000000           True                 True
+32    b2_cpu_stress_r1_ON      33582.0  6.896579e+04    0.000000     0.000000           True                 True
+34    b2_cpu_stress_r2_ON      67746.0  7.649816e+04    0.000000     0.000000           True                 True
+36   c3_wholesecond_r1_ON    5712775.0  1.409270e+05    0.350427     0.000000          False                False
+38  c3_wholesecond_r2_OFF    9751103.0  5.996106e+04    0.000000     0.000000          False                False
+40   c3_wholesecond_r2_ON    2409902.0  1.266380e+05    0.427350     0.000000          False                False
+42   c3_wholesecond_r3_ON  457557559.0  9.165203e+04    0.008547     0.000000          False                False
+44      null_switch_r1_ON      75044.0  8.477162e+04    0.000000     0.000000           True                 True
+46      null_switch_r2_ON     125621.0  6.152998e+04    0.000000     0.000000           True                 True
+48      null_switch_r3_ON     102078.0  1.277786e+05    0.000000     0.000000           True                 True

@@ -1,0 +1,151 @@
+=== RUN1 failover block: 12 trials, slot=660s, run=run1 role=pc4 ===
+    total ~132.0 minutes
+*** DRY: nothing is executed ***
+>>> COORDINATE: 3-2-1, press Enter together NOW
+[dry] skip wait
+start epoch=1796972956.355300370 (2026-12-11T07:09:16.357226554Z)
+--- [1/12] b3_gm_failover_r1_OFF  anchor=+0s ---
+2026-12-11T07:09:16.376469428Z,0.0,TRIAL_START,b3_gm_failover_r1_OFF base=b3_gm_failover arm=OFF class=benign role=pc4 run=run1
+2026-12-11T07:09:16.381263206Z,0.0,MARK,b3_gm_failover_r1_OFF_start
+2026-12-11T07:09:16.393543480Z,0.0,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.398420053Z,0.0,MARK,b3_gm_failover_r1_OFF_inj_start
+2026-12-11T07:09:16.403911564Z,0.0,MARK,b3_gm_failover_r1_OFF_inj_end
+2026-12-11T07:09:16.408830651Z,0.1,MARK,b3_gm_failover_r1_OFF_end
+2026-12-11T07:09:16.414127768Z,0.1,TRIAL_END,b3_gm_failover_r1_OFF
+--- [2/12] b3b_unplanned_failover_r1_ON  anchor=+660s ---
+2026-12-11T07:09:16.432711766Z,-659.9,TRIAL_START,b3b_unplanned_failover_r1_ON base=b3b_unplanned_failover arm=ON class=benign role=pc4 run=run1
+2026-12-11T07:09:16.438412117Z,-659.9,MARK,b3b_unplanned_failover_r1_ON_start
+2026-12-11T07:09:16.443655427Z,-659.9,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:16.453916030Z,-659.9,MARK,b3b_unplanned_failover_r1_ON_inj_start
+2026-12-11T07:09:16.469302652Z,-659.9,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.475191734Z,-659.9,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:16.481026828Z,-659.9,MARK,b3b_unplanned_failover_r1_ON_inj_end
+2026-12-11T07:09:16.491703494Z,-659.9,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.500044719Z,-659.9,MARK,b3b_unplanned_failover_r1_ON_end
+2026-12-11T07:09:16.506064157Z,-659.9,TRIAL_END,b3b_unplanned_failover_r1_ON
+--- [3/12] b3_gm_failover_r1_ON  anchor=+1320s ---
+2026-12-11T07:09:16.532260060Z,-1319.8,TRIAL_START,b3_gm_failover_r1_ON base=b3_gm_failover arm=ON class=benign role=pc4 run=run1
+2026-12-11T07:09:16.537812032Z,-1319.8,MARK,b3_gm_failover_r1_ON_start
+2026-12-11T07:09:16.549605408Z,-1319.8,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.555288651Z,-1319.8,MARK,b3_gm_failover_r1_ON_inj_start
+2026-12-11T07:09:16.560805850Z,-1319.8,MARK,b3_gm_failover_r1_ON_inj_end
+2026-12-11T07:09:16.565883915Z,-1319.8,MARK,b3_gm_failover_r1_ON_end
+2026-12-11T07:09:16.571146598Z,-1319.8,TRIAL_END,b3_gm_failover_r1_ON
+--- [4/12] b3b_unplanned_failover_r1_OFF  anchor=+1980s ---
+2026-12-11T07:09:16.589189519Z,-1979.8,TRIAL_START,b3b_unplanned_failover_r1_OFF base=b3b_unplanned_failover arm=OFF class=benign role=pc4 run=run1
+2026-12-11T07:09:16.594856844Z,-1979.8,MARK,b3b_unplanned_failover_r1_OFF_start
+2026-12-11T07:09:16.600703381Z,-1979.8,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:16.606301878Z,-1979.8,MARK,b3b_unplanned_failover_r1_OFF_inj_start
+2026-12-11T07:09:16.616716106Z,-1979.7,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.622895790Z,-1979.7,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:16.628895998Z,-1979.7,MARK,b3b_unplanned_failover_r1_OFF_inj_end
+2026-12-11T07:09:16.641790904Z,-1979.7,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.647733330Z,-1979.7,MARK,b3b_unplanned_failover_r1_OFF_end
+2026-12-11T07:09:16.653575669Z,-1979.7,TRIAL_END,b3b_unplanned_failover_r1_OFF
+--- [5/12] b3_gm_failover_r2_ON  anchor=+2640s ---
+2026-12-11T07:09:16.676186972Z,-2639.7,TRIAL_START,b3_gm_failover_r2_ON base=b3_gm_failover arm=ON class=benign role=pc4 run=run1
+2026-12-11T07:09:16.682147920Z,-2639.7,MARK,b3_gm_failover_r2_ON_start
+2026-12-11T07:09:16.694398846Z,-2639.7,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.700697056Z,-2639.7,MARK,b3_gm_failover_r2_ON_inj_start
+2026-12-11T07:09:16.707216900Z,-2639.7,MARK,b3_gm_failover_r2_ON_inj_end
+2026-12-11T07:09:16.712766195Z,-2639.6,MARK,b3_gm_failover_r2_ON_end
+2026-12-11T07:09:16.717236999Z,-2639.6,TRIAL_END,b3_gm_failover_r2_ON
+--- [6/12] b3b_unplanned_failover_r2_OFF  anchor=+3300s ---
+2026-12-11T07:09:16.736074257Z,-3299.6,TRIAL_START,b3b_unplanned_failover_r2_OFF base=b3b_unplanned_failover arm=OFF class=benign role=pc4 run=run1
+2026-12-11T07:09:16.741172943Z,-3299.6,MARK,b3b_unplanned_failover_r2_OFF_start
+2026-12-11T07:09:16.746362291Z,-3299.6,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:16.751416180Z,-3299.6,MARK,b3b_unplanned_failover_r2_OFF_inj_start
+2026-12-11T07:09:16.761174184Z,-3299.6,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.766690790Z,-3299.6,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:16.771615128Z,-3299.6,MARK,b3b_unplanned_failover_r2_OFF_inj_end
+2026-12-11T07:09:16.781059444Z,-3299.6,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.785910164Z,-3299.6,MARK,b3b_unplanned_failover_r2_OFF_end
+2026-12-11T07:09:16.790468800Z,-3299.6,TRIAL_END,b3b_unplanned_failover_r2_OFF
+--- [7/12] b3_gm_failover_r2_OFF  anchor=+3960s ---
+2026-12-11T07:09:16.807548288Z,-3959.6,TRIAL_START,b3_gm_failover_r2_OFF base=b3_gm_failover arm=OFF class=benign role=pc4 run=run1
+2026-12-11T07:09:16.812414135Z,-3959.5,MARK,b3_gm_failover_r2_OFF_start
+2026-12-11T07:09:16.822438579Z,-3959.5,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.827013457Z,-3959.5,MARK,b3_gm_failover_r2_OFF_inj_start
+2026-12-11T07:09:16.831491569Z,-3959.5,MARK,b3_gm_failover_r2_OFF_inj_end
+2026-12-11T07:09:16.835947852Z,-3959.5,MARK,b3_gm_failover_r2_OFF_end
+2026-12-11T07:09:16.841377817Z,-3959.5,TRIAL_END,b3_gm_failover_r2_OFF
+--- [8/12] b3b_unplanned_failover_r2_ON  anchor=+4620s ---
+2026-12-11T07:09:16.858107958Z,-4619.5,TRIAL_START,b3b_unplanned_failover_r2_ON base=b3b_unplanned_failover arm=ON class=benign role=pc4 run=run1
+2026-12-11T07:09:16.862307305Z,-4619.5,MARK,b3b_unplanned_failover_r2_ON_start
+2026-12-11T07:09:16.867053964Z,-4619.5,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:16.872147419Z,-4619.5,MARK,b3b_unplanned_failover_r2_ON_inj_start
+2026-12-11T07:09:16.881622336Z,-4619.5,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.886598522Z,-4619.5,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:16.891729109Z,-4619.5,MARK,b3b_unplanned_failover_r2_ON_inj_end
+2026-12-11T07:09:16.901292521Z,-4619.5,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.906283793Z,-4619.5,MARK,b3b_unplanned_failover_r2_ON_end
+2026-12-11T07:09:16.910530286Z,-4619.4,TRIAL_END,b3b_unplanned_failover_r2_ON
+--- [9/12] b3_gm_failover_r3_OFF  anchor=+5280s ---
+2026-12-11T07:09:16.925518000Z,-5279.4,TRIAL_START,b3_gm_failover_r3_OFF base=b3_gm_failover arm=OFF class=benign role=pc4 run=run1
+2026-12-11T07:09:16.930497225Z,-5279.4,MARK,b3_gm_failover_r3_OFF_start
+2026-12-11T07:09:16.939927312Z,-5279.4,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:16.944830596Z,-5279.4,MARK,b3_gm_failover_r3_OFF_inj_start
+2026-12-11T07:09:16.949802991Z,-5279.4,MARK,b3_gm_failover_r3_OFF_inj_end
+2026-12-11T07:09:16.954619287Z,-5279.4,MARK,b3_gm_failover_r3_OFF_end
+2026-12-11T07:09:16.959253059Z,-5279.4,TRIAL_END,b3_gm_failover_r3_OFF
+--- [10/12] b3b_unplanned_failover_r3_ON  anchor=+5940s ---
+2026-12-11T07:09:16.975066053Z,-5939.4,TRIAL_START,b3b_unplanned_failover_r3_ON base=b3b_unplanned_failover arm=ON class=benign role=pc4 run=run1
+2026-12-11T07:09:16.979575202Z,-5939.4,MARK,b3b_unplanned_failover_r3_ON_start
+2026-12-11T07:09:16.984063199Z,-5939.4,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:16.988213015Z,-5939.4,MARK,b3b_unplanned_failover_r3_ON_inj_start
+2026-12-11T07:09:16.996490266Z,-5939.4,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:17.001363773Z,-5939.4,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:17.005872990Z,-5939.4,MARK,b3b_unplanned_failover_r3_ON_inj_end
+2026-12-11T07:09:17.014586769Z,-5939.3,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:17.018523459Z,-5939.3,MARK,b3b_unplanned_failover_r3_ON_end
+2026-12-11T07:09:17.022381171Z,-5939.3,TRIAL_END,b3b_unplanned_failover_r3_ON
+--- [11/12] b3_gm_failover_r3_ON  anchor=+6600s ---
+2026-12-11T07:09:17.040121401Z,-6599.3,TRIAL_START,b3_gm_failover_r3_ON base=b3_gm_failover arm=ON class=benign role=pc4 run=run1
+2026-12-11T07:09:17.045059708Z,-6599.3,MARK,b3_gm_failover_r3_ON_start
+2026-12-11T07:09:17.054430723Z,-6599.3,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:17.059887484Z,-6599.3,MARK,b3_gm_failover_r3_ON_inj_start
+2026-12-11T07:09:17.064842138Z,-6599.3,MARK,b3_gm_failover_r3_ON_inj_end
+2026-12-11T07:09:17.070266927Z,-6599.3,MARK,b3_gm_failover_r3_ON_end
+2026-12-11T07:09:17.075157183Z,-6599.3,TRIAL_END,b3_gm_failover_r3_ON
+--- [12/12] b3b_unplanned_failover_r3_OFF  anchor=+7260s ---
+2026-12-11T07:09:17.092072795Z,-7259.3,TRIAL_START,b3b_unplanned_failover_r3_OFF base=b3b_unplanned_failover arm=OFF class=benign role=pc4 run=run1
+2026-12-11T07:09:17.096717827Z,-7259.3,MARK,b3b_unplanned_failover_r3_OFF_start
+2026-12-11T07:09:17.101011954Z,-7259.3,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:17.106804348Z,-7259.3,MARK,b3b_unplanned_failover_r3_OFF_inj_start
+2026-12-11T07:09:17.116175916Z,-7259.2,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:17.120902129Z,-7259.2,ACTION,stop PC4 standby
+    [dry] would run: pkill -f 'ptp4l -f /home/claude/kit/S3/perpc_run1/pc4_standby.cfg' || true
+2026-12-11T07:09:17.126193973Z,-7259.2,MARK,b3b_unplanned_failover_r3_OFF_inj_end
+2026-12-11T07:09:17.135603793Z,-7259.2,ACTION,start PC4 standby: ptp4l -f pc4_standby.cfg -i enp3s0
+    [dry] would run: setsid ptp4l -f '/home/claude/kit/S3/perpc_run1/pc4_standby.cfg' -i 'enp3s0' -m >> '/tmp/dry/PC4_standbyGM_run1/logs/ptp4l_pc4_standby.log' 2>&1 < /dev/null &
+2026-12-11T07:09:17.140613779Z,-7259.2,MARK,b3b_unplanned_failover_r3_OFF_end
+2026-12-11T07:09:17.145775993Z,-7259.2,TRIAL_END,b3b_unplanned_failover_r3_OFF
+=== RUN1 failover block DONE (12 trials) ===

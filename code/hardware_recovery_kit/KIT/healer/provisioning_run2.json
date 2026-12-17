@@ -1,0 +1,9 @@
+{
+  "run": "run2",
+  "description": "Run 2 - attack/healer run. Only PC2 (grandmaster) and PC3 (slave) are provisioned. PC4 is NOT provisioned. Operator configuration, not a measurement.",
+  "v4_context_file": "context_run2_attack_v3.json",
+  "sources": [
+    {"name": "PC2 grandmaster (HP Z1, eno1)", "mac": "2c:58:b9:94:3f:ba", "role": "master", "clock_identities": ["2c58b9fffe943fba"]},
+    {"name": "PC3 slave (5G box, enp108s0)", "mac": "1c:69:7a:cb:dc:d4", "role": "client", "clock_identities": ["1c697afffecbdcd4"]}
+  ]
+}

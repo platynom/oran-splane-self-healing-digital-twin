@@ -1,0 +1,184 @@
+test_benign_and_unknown (__main__.T.test_benign_and_unknown) ... /home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:118: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/claude/kit/S3/healer/provisioning_run2.json' mode='r' encoding='utf-8'>
+  self.prov = json.load(open(os.path.join(HERE, f"provisioning_{args.run}.json")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/claude/kit/S3/healer/context_run2_attack_v3.json' mode='r' encoding='utf-8'>
+  self.ctx = json.load(open(os.path.join(HERE, self.prov["v4_context_file"])))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_hash_refusal (__main__.T.test_hash_refusal) ... /home/claude/kit/S3/tests/test_healer.py:20: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5tw3ix60/frozen/decision_rule_v4.py' mode='a' encoding='utf-8'>
+  open(os.path.join(d, "frozen", "decision_rule_v4.py"), "a").write("\n# tamper\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:83: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5tw3ix60/freeze_healer.json' mode='r' encoding='utf-8'>
+  fz = json.load(open(os.path.join(kitdir, "freeze_healer.json")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/healer_hw.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/decision_rule_v5.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/frozen/ptp_deep_extract.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/provisioning_run1.json'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/provisioning_run2.json'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/context_run1_backupgm_v3.json'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/context_run2_attack_v3.json'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/xdp/xdp_ptp_allowlist.c'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/xdp/build_xdp.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/xdp/allowlist_run1.h'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/xdp/allowlist_run2.h'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/xdp/xdp_ptp_allowlist_run1.o'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp5tw3ix60/xdp/xdp_ptp_allowlist_run2.o'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:83: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/claude/kit/S3/healer/freeze_healer.json' mode='r' encoding='utf-8'>
+  fz = json.load(open(os.path.join(kitdir, "freeze_healer.json")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/healer_hw.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/decision_rule_v5.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/ptp_deep_extract.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/provisioning_run1.json'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/provisioning_run2.json'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/context_run1_backupgm_v3.json'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/context_run2_attack_v3.json'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/xdp/xdp_ptp_allowlist.c'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/xdp/build_xdp.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/xdp/allowlist_run1.h'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/xdp/allowlist_run2.h'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/xdp/xdp_ptp_allowlist_run1.o'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:56: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/xdp/xdp_ptp_allowlist_run2.o'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_mann_whitney_exact (__main__.T.test_mann_whitney_exact) ... ok
+test_observe_mode_never_acts (__main__.T.test_observe_mode_never_acts) ... /home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_persistence_2_of_3 (__main__.T.test_persistence_2_of_3) ... /home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_plus_sign_parsing (__main__.T.test_plus_sign_parsing) ... /home/claude/kit/S3/tests/test_healer.py:87: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptyhpwaot/pmc_x.log' mode='w' encoding='utf-8'>
+  open(p, "w").write("### 100.0\n\t\tmaster_offset              +1234\n\t\tgrandmasterIdentity  2c58b9.fffe.943fba\n\t\tportState SLAVE\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/analysis/analyse_healer.py:50: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptyhpwaot/pmc_x.log' mode='r' encoding='utf-8'>
+  for line in open(path, errors="replace"):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_provisioned_never_isolated (__main__.T.test_provisioned_never_isolated) ... /home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:118: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/claude/kit/S3/healer/provisioning_run1.json' mode='r' encoding='utf-8'>
+  self.prov = json.load(open(os.path.join(HERE, f"provisioning_{args.run}.json")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/healer_hw.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/claude/kit/S3/healer/context_run1_backupgm_v3.json' mode='r' encoding='utf-8'>
+  self.ctx = json.load(open(os.path.join(HERE, self.prov["v4_context_file"])))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_single_attach_for_multiple_sources (__main__.T.test_single_attach_for_multiple_sources) ... /home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_v5_refuses_tampered_v4 (__main__.T.test_v5_refuses_tampered_v4) ... /home/claude/kit/S3/tests/test_healer.py:25: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3ahi3yvc/frozen/decision_rule_v4.py' mode='a' encoding='utf-8'>
+  open(os.path.join(d, "frozen", "decision_rule_v4.py"), "a").write("\n#x\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_xdp_command_construction_and_rollback (__main__.T.test_xdp_command_construction_and_rollback) ... /home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule_v4.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/claude/kit/S3/healer/decision_rule_v5.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/kit/S3/healer/frozen/decision_rule.py'>
+  return hashlib.sha256(open(p, "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_xdp_objects_have_no_maps_or_data (__main__.T.test_xdp_objects_have_no_maps_or_data) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.065s
+
+OK

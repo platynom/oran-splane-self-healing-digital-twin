@@ -1,0 +1,14 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\renewcommand{\familydefault}{\rmdefault}\usepackage{mathptmx}
+\begin{document}
+\begin{tikzpicture}[font=\scriptsize, node distance=5mm,
+  blk/.style={draw, rounded corners=2pt, align=center, minimum height=8mm, text width=19mm, inner sep=2pt}]
+\node[blk, text width=17mm] (sw) {HP V1910\\switch (isolated)};
+\node[blk, left=7mm of sw, yshift=6mm] (pc2) {PC2 grandmaster\\(SW timestamps)};
+\node[blk, right=7mm of sw, yshift=6mm] (pc3) {PC3 client, HW\\timestamps + monitor};
+\node[blk, left=7mm of sw, yshift=-6mm] (pc1) {PC1 passive\\capture};
+\node[blk, right=7mm of sw, yshift=-6mm] (pc4) {PC4 attacker /\\standby GM};
+\foreach \n in {pc1,pc2,pc3,pc4} \draw (\n) -- (sw);
+\end{tikzpicture}
+\end{document}

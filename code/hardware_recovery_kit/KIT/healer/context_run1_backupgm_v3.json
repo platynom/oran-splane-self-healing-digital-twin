@@ -1,0 +1,21 @@
+{
+  "scenario": "hw_baseline",
+  "class": "healthy",
+  "fault_id": "none",
+  "gm_allowlist": [
+    "2c58b9fffe943fba",
+    "8cdcd4fffe541d1f"
+  ],
+  "provisioned_backup_gm": "8cdcd4fffe541d1f",
+  "expected_bc_identity": "2c58b9fffe943fba",
+  "expected_client_identities": [
+    "1c697afffecbdcd4"
+  ],
+  "expected_steps_removed_at_ru": 0,
+  "maintenance_window_open": false,
+  "leap_window_open": false,
+  "emulated_gm_identities": [
+    "2c58b9fffe943fba",
+    "8cdcd4fffe541d1f"
+  ]
+}

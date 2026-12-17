@@ -1,0 +1,10 @@
+1796979914.872470387 ip link set dev lo xdpgeneric off
+1796979954.888085551 ip link set dev lo xdpgeneric object /home/claude/kit/S3/healer/xdp/xdp_ptp_allowlist_run2.o section xdp
+1796979954.894091723 ip -d link show dev lo
+1796979959.886030582 ip -d link show dev lo
+1796979964.894537566 ip -d link show dev lo
+1796979970.886879808 ip -d link show dev lo
+1796979976.891913222 ip -d link show dev lo
+1796979982.880599320 ip -d link show dev lo
+1796979982.884761017 ip -d link show dev lo
+1796979982.888355581 ip link set dev lo xdpgeneric off

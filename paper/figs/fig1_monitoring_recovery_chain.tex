@@ -1,0 +1,24 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\renewcommand{\familydefault}{\rmdefault}\usepackage{mathptmx}
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize, node distance=4mm,
+  blk/.style={draw, rounded corners=2pt, align=center, minimum height=9mm, text width=15mm, inner sep=2pt, fill=white},
+  arr/.style={-{Stealth[length=1.8mm]}, thick}]
+\node[blk] (cap) {PTP capture\\(per-frame\\records)};
+\node[blk, right=of cap] (win) {6\,s window,\\evaluated\\every 1\,s};
+\node[blk, right=of win] (rule) {Frozen rule:\\ATTACK /\\BENIGN /\\UNKNOWN};
+\node[blk, right=of rule] (per) {2-of-3\\persistence,\\12\,s warm-up};
+\node[blk, right=of per] (loc) {Localize\\Ethernet\\source};
+\node[blk, right=of loc] (act) {Isolate source\\or fail over\\to standby};
+\node[blk, right=of act] (ver) {Verify via\\\texttt{pmc}\\($\le$20\,s)};
+\node[blk, right=of ver] (rb) {Success: log\\Fail: roll back\\+ escalate};
+\node[blk, above=4mm of rule, text width=40mm, minimum height=6mm, fill=gray!10] (ctx) {Operator context: provisioned GM, BC, clients; maintenance window};
+\node[blk, below=5mm of rule, xshift=-10mm, text width=27mm, minimum height=6mm, fill=gray!10] (ml) {Learned detector with\\conformal abstention\\(shadow mode)};
+\node[blk, below=4mm of act, text width=30mm, minimum height=6mm, fill=gray!10] (svc) {Service-continuity channel:\\no provisioned Announce $>$2\,s};
+\node[blk, below=5mm of per, xshift=8mm, text width=20mm, minimum height=6mm, fill=gray!10] (esc) {UNKNOWN or\\guard blocks\\$\rightarrow$ escalate};
+\draw[arr] (cap) -- (win); \draw[arr] (win) -- (rule); \draw[arr] (rule) -- (per);
+\draw[arr] (per) -- (loc); \draw[arr] (loc) -- (act); \draw[arr] (act) -- (ver); \draw[arr] (ver) -- (rb);
+\draw[arr] (ctx) -- (rule); \draw[arr, dashed] (ml.north) -- (rule.south); \draw[arr] (svc) -- (act); \draw[arr] (per.south) -- (per.south |- esc.north);
+\end{tikzpicture}
+\end{document}
