@@ -30,9 +30,9 @@ Samples are small and no radio unit was in the loop. Limitations are listed in S
 | [docs/PROJECT_EXPLAINED.md](docs/PROJECT_EXPLAINED.md) | Plain-language guide to the whole project |
 | [docs/worklet/](docs/worklet/) | Worklet summary, claim audit, errata (13, 16, 17 Dec), trace from every paper number to its source file, Run 2 wire check and latency, secondary AI re-test |
 | [docs/research/](docs/research/) | Catalogues of benign faults and conformance/robustness tests used to design the scenarios |
-| [data/](data/) | Dataset index: what was collected, how, sizes, SHA-256 checksums and download links (files are release assets) |
+| [data/](data/) | All 19 collected datasets (`data/archives/`, Git LFS) and their index: what was collected, how, sizes, SHA-256 checksums |
 | [01_CURRENT_SPlane_SelfHealing/oran_splane_selfhealing/](01_CURRENT_SPlane_SelfHealing/oran_splane_selfhealing/) | Software testbed package: ingest, PTP deep extraction, frozen rules (`run/`), harness, statistics, tests (CI) |
-| [outputs/empirical_software_network_pilot_v1/](outputs/empirical_software_network_pilot_v1/) | September software-network pilot: scripts, reports, the four captures the tests use (all other runs are a release asset) |
+| [outputs/empirical_software_network_pilot_v1/](outputs/empirical_software_network_pilot_v1/) | September software-network pilot: scripts, reports and the v4 captures the tests use (all other runs are in data/archives/) |
 | [code/recovery_loop_software/](code/recovery_loop_software/) | Recovery loop and the frozen testbed copy behind the 140-run campaign |
 | [code/hardware_analysis/](code/hardware_analysis/) | Session 1 analysis, frozen rule v4, AI layer v2 pipeline, Session 2 evaluation |
 | [code/hardware_recovery_kit/](code/hardware_recovery_kit/) | Pre-registered hardware healer kit exactly as delivered to the lab (Runs 1 and 2) |
@@ -43,7 +43,7 @@ Samples are small and no radio unit was in the loop. Limitations are listed in S
 
 ## Datasets
 
-All collected datasets are attached to the GitHub release **`prism-final-2026-12-17`**. See [data/README.md](data/README.md) for what each one contains, how it was collected and its checksum. In brief:
+All collected datasets are in [data/archives/](data/archives/) (626 MB, Git LFS: click to download, or `git lfs pull` after cloning). See [data/README.md](data/README.md) for what each one contains, how it was collected and its checksum. In brief:
 - software detection (168 runs) and recovery (140 runs) campaigns;
 - the September software pilot;
 - the August software-testbed telemetry and the October two-machine measurement;
@@ -55,7 +55,7 @@ All collected datasets are attached to the GitHub release **`prism-final-2026-12
 
 - Software package tests: `cd 01_CURRENT_SPlane_SelfHealing/oran_splane_selfhealing && pip install -r requirements.txt && python -m pytest tests` (82 pass, 2 skip on Python 3.13; also run by CI).
 - Paper: build `paper/main.tex` with pdflatex + bibtex (IEEEtran), or upload the folder to Overleaf.
-- Offline evaluation: each folder in `code/offline_evaluation/` has its protocol (hashed before scoring), report and scripts. Paths in the scripts point to the original working directory; the inputs are the release asset `offline_evaluation_inputs_2026-12-16.zip`.
+- Offline evaluation: each folder in `code/offline_evaluation/` has its protocol (hashed before scoring), report and scripts. Paths in the scripts point to the original working directory; the inputs are `data/archives/offline_evaluation_inputs_2026-12-16.zip`.
 - Every number in paper Section IV-K is mapped to its source file in [docs/worklet/PAPER_V2_1_TRACE.md](docs/worklet/PAPER_V2_1_TRACE.md).
 
 ## Integrity

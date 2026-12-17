@@ -113,4 +113,4 @@ The package `19_PRISM_SUBMISSION_v2_2026-12-16` (77 files, 554 MB):
 | 07_Offline_Evaluation | Code, results and retrained models of the offline analysis |
 | MANIFEST.csv, VERIFY_REPORT.md | Checksums of every file and the integrity check |
 
-The same material is in the public GitHub repository, with the datasets attached to the release `prism-final-2026-12-17`.
+The same material is in the public GitHub repository [platynom/oran-splane-self-healing-digital-twin](https://github.com/platynom/oran-splane-self-healing-digital-twin), with every dataset in `data/archives/` (Git LFS).
