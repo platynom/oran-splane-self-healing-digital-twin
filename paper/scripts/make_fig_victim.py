@@ -6,7 +6,7 @@ s['offset']=pd.to_numeric(s.offset,errors='coerce'); s['abs_us']=s.offset.abs()/
 REAL='2c58b9.fffe.943fba'
 order=[('a1_forged_sync','A: forged Sync (a1)'),('a2_fake_gm','B: rogue grandmaster (a2)'),('c3_wholesecond','C: forged Announce, whole-second (c3)'),
        ('a3_flood','D: Delay_Req flood (a3)'),('c2_malformed','E: malformed PTP (c2)'),('null_switch','F: no-attack control (null)')]
-plt.rcParams.update({'font.size':7.5,'font.family':'serif','axes.linewidth':0.6})
+plt.rcParams.update({'pdf.fonttype':42,'ps.fonttype':42,'font.size':7.5,'font.family':'serif','axes.linewidth':0.6})
 fig,axs=plt.subplots(3,2,figsize=(7.0,4.6),sharex=True)
 for ax,(cls,title) in zip(axs.flat,order):
     r=m[(m.cls==cls)&(m.rep=='r1')].iloc[0]

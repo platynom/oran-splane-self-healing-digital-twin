@@ -6,7 +6,7 @@ H=pd.read_csv(os.path.join(here,'wp2_healer_summary.csv')); S=H[H.variant.isin([
 n=len(S); v2=int(S.v2.sum()); ag=int(S['v3-agree'].sum()); an=int(S['v3-any'].sum())
 cls=['a3_flood','a1_forged_sync','a2_fake_gm','c3_wholesecond']; lab=['a3 flood','a1 forged\nSync','a2 rogue\nGM','c3 whole-\nsecond']
 V=[[r[c][k] for c in cls] for k in ['rule_full','rule_blind','mtf_blind','hybrid_blind']]
-plt.rcParams.update({'font.size':8,'font.family':'serif'})
+plt.rcParams.update({'pdf.fonttype':42,'ps.fonttype':42,'font.size':8,'font.family':'serif'})
 fig,ax=plt.subplots(1,2,figsize=(7.16,2.7),gridspec_kw={'width_ratios':[1.6,1]})
 x=np.arange(4); w=0.2; cols=['#9aa0a6','#c5221f','#1967d2','#188038']
 labs=['rule v5 (full)','rule, own clause removed','M-TF retrained w/o class','hybrid (blind)']

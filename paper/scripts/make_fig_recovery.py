@@ -6,7 +6,7 @@ r1=pd.read_csv('/tmp/r1/analysis_run1/trials_run1.csv'); r2=pd.read_csv('/tmp/r2
 d=pd.concat([r1,r2],ignore_index=True)
 order=[('a1_forged_sync','a1 forged Sync'),('a2_fake_gm','a2 rogue GM'),('a3_flood','a3 Delay_Req flood'),('c3_wholesecond','c3 whole-second'),
        ('null_switch','null control'),('b2_cpu_stress','b2 CPU stress'),('b3_gm_failover','b3 planned failover'),('b3b_unplanned_failover','b3b unplanned failover'),('b4_cable_pull','b4 cable pull')]
-plt.rcParams.update({'font.size':7.5,'font.family':'serif','axes.linewidth':0.6})
+plt.rcParams.update({'pdf.fonttype':42,'ps.fonttype':42,'font.size':7.5,'font.family':'serif','axes.linewidth':0.6})
 fig,ax=plt.subplots(figsize=(3.45,2.8))
 ON,OFF='#257de0','#f47230'
 for i,(b,lab) in enumerate(order):
