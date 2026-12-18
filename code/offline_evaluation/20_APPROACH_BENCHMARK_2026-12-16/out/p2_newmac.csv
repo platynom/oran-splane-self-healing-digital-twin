@@ -1,0 +1,15 @@
+protocol,method,group,truth,n,attack,unknown,rate,lo,hi
+P2-newMAC,TS-TF (attacker MAC as seen in training),a1_forged_sync,ATTACK,18,18,0,1.0,0.8241154494176252,1.0000000000000002
+P2-newMAC,TS-TF (attacker MAC as seen in training),a2_fake_gm,ATTACK,18,18,0,1.0,0.8241154494176252,1.0000000000000002
+P2-newMAC,TS-TF (attacker MAC as seen in training),a3_flood,ATTACK,12,12,0,1.0,0.7574992425007574,0.9999999999999998
+P2-newMAC,TS-TF (attacker MAC as seen in training),b2_cpu_stress,BENIGN,28,0,0,0.0,0.0,0.12064720365810762
+P2-newMAC,TS-TF (attacker MAC as seen in training),c3_wholesecond,ATTACK,12,12,0,1.0,0.7574992425007574,0.9999999999999998
+P2-newMAC,TS-TF (attacker MAC as seen in training),null_switch,BENIGN,42,0,0,0.0,0.0,0.08380161250916197
+P2-newMAC,TS-TF (attacker MAC as seen in training),pre-event,BENIGN,140,0,0,0.0,0.0,0.02670715564899167
+P2-newMAC,TS-TF (attacker MAC replaced by unseen MAC),a1_forged_sync,ATTACK,18,18,0,1.0,0.8241154494176252,1.0000000000000002
+P2-newMAC,TS-TF (attacker MAC replaced by unseen MAC),a2_fake_gm,ATTACK,18,18,0,1.0,0.8241154494176252,1.0000000000000002
+P2-newMAC,TS-TF (attacker MAC replaced by unseen MAC),a3_flood,ATTACK,12,12,0,1.0,0.7574992425007574,0.9999999999999998
+P2-newMAC,TS-TF (attacker MAC replaced by unseen MAC),b2_cpu_stress,BENIGN,28,0,0,0.0,0.0,0.12064720365810762
+P2-newMAC,TS-TF (attacker MAC replaced by unseen MAC),c3_wholesecond,ATTACK,12,12,0,1.0,0.7574992425007574,0.9999999999999998
+P2-newMAC,TS-TF (attacker MAC replaced by unseen MAC),null_switch,BENIGN,42,0,0,0.0,0.0,0.08380161250916197
+P2-newMAC,TS-TF (attacker MAC replaced by unseen MAC),pre-event,BENIGN,140,0,0,0.0,0.0,0.02670715564899167

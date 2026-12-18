@@ -1,0 +1,137 @@
+
+== A-only (frozen M-TF, no learning)
+day          group   n  ATTACK  UNKNOWN  labels first_trial later diagnosed_correct
+ R2 a1_forged_sync  18      18        0       0         3/3 15/15                 -
+ R2     a2_fake_gm  18      18        0       0         3/3 15/15                 -
+ R2       a3_flood  12      12        0       0         3/3   9/9                 -
+ R2  b2_cpu_stress  28       0       28       0         NaN   NaN               NaN
+ R2 c3_wholesecond  12      12        0       0         3/3   9/9                 -
+ R2    null_switch  42       0       41       0         NaN   NaN               NaN
+ R2      pre-event 140       0      134       0         NaN   NaN               NaN
+ S2 a1_forged_sync   9       9        0       0         3/3   6/6                 -
+ S2     a2_fake_gm   9       9        0       0         3/3   6/6                 -
+ S2       a3_flood   9       9        0       0         3/3   6/6                 -
+ S2  b2_cpu_stress  14       0       14       0         NaN   NaN               NaN
+ S2   c2_malformed   9       9        0       0         3/3   6/6                 -
+ S2 c3_wholesecond   9       9        0       0         3/3   6/6                 -
+ S2    null_switch  42       1       40       0         NaN   NaN               NaN
+ S2      overnight 966       5      933       0         NaN   NaN               NaN
+ S2      pre-event 105       0      101       0         NaN   NaN               NaN
+
+== OWL-O1 (analyst labels)
+day          group   n  ATTACK  UNKNOWN  labels first_trial later diagnosed_correct
+ R2 a1_forged_sync  18      18        0       1         3/3 15/15             17/17
+ R2     a2_fake_gm  18      18        0       0         3/3 15/15             18/18
+ R2       a3_flood  12      12        0       0         3/3   9/9             12/12
+ R2  b2_cpu_stress  28       0        0       0         NaN   NaN               NaN
+ R2 c3_wholesecond  12      12        0       0         3/3   9/9             12/12
+ R2    null_switch  42       0        0       0         NaN   NaN               NaN
+ R2      pre-event 140       0        0       0         NaN   NaN               NaN
+ S2 a1_forged_sync   9       9        0       9         3/3   6/6                 -
+ S2     a2_fake_gm   9       9        0       4         3/3   6/6               5/5
+ S2       a3_flood   9       9        0       1         3/3   6/6               8/8
+ S2  b2_cpu_stress  14       0        1       1         NaN   NaN               NaN
+ S2   c2_malformed   9       0        0       0         0/3   0/6                 -
+ S2 c3_wholesecond   9       9        0       3         3/3   6/6               6/6
+ S2    null_switch  42       0        0       0         NaN   NaN               NaN
+ S2      overnight 966       0        1       1         NaN   NaN               NaN
+ S2      pre-event 105       0        0       0         NaN   NaN               NaN
+
+== OWL-O2 (automatic outcome labels)
+day          group   n  ATTACK  UNKNOWN  labels first_trial later diagnosed_correct
+ R2 a1_forged_sync  18      18        0       0         3/3 15/15              0/18
+ R2     a2_fake_gm  18      18        0       0         3/3 15/15              0/18
+ R2       a3_flood  12       0        0       0         0/3   0/9                 -
+ R2  b2_cpu_stress  28       0        0       0         NaN   NaN               NaN
+ R2 c3_wholesecond  12       0        0       0         0/3   0/9                 -
+ R2    null_switch  42       0        0       0         NaN   NaN               NaN
+ R2      pre-event 140       0        0       0         NaN   NaN               NaN
+ S2 a1_forged_sync   9       9        0       3         3/3   6/6               0/6
+ S2     a2_fake_gm   9       9        0       2         3/3   6/6               0/7
+ S2       a3_flood   9       1        0       1         1/3   0/6                 -
+ S2  b2_cpu_stress  14       0        1       1         NaN   NaN               NaN
+ S2   c2_malformed   9       0        0       0         0/3   0/6                 -
+ S2 c3_wholesecond   9       0        0       0         0/3   0/6                 -
+ S2    null_switch  42       0        0       0         NaN   NaN               NaN
+ S2      overnight 966       0        1       1         NaN   NaN               NaN
+ S2      pre-event 105       0        0       0         NaN   NaN               NaN
+
+== OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK)
+day          group   n  ATTACK  UNKNOWN  labels first_trial later diagnosed_correct
+ R2 a1_forged_sync  18      18        0       1         3/3 15/15             17/17
+ R2     a2_fake_gm  18      18        0       0         3/3 15/15             18/18
+ R2       a3_flood  12      12        0       0         3/3   9/9             12/12
+ R2  b2_cpu_stress  28       0        0       0         NaN   NaN               NaN
+ R2 c3_wholesecond  12      12        0       0         3/3   9/9             12/12
+ R2    null_switch  42       0        0       0         NaN   NaN               NaN
+ R2      pre-event 140       0        0       0         NaN   NaN               NaN
+ S2 a1_forged_sync   9       9        0       9         3/3   6/6                 -
+ S2     a2_fake_gm   9       9        0       4         3/3   6/6               5/5
+ S2       a3_flood   9       9        0       1         3/3   6/6               8/8
+ S2  b2_cpu_stress  14       0        1       1         NaN   NaN               NaN
+ S2   c2_malformed   9       9        0       1         3/3   6/6               8/8
+ S2 c3_wholesecond   9       9        0       3         3/3   6/6               6/6
+ S2    null_switch  42       1        0       1         NaN   NaN               NaN
+ S2      overnight 966       5        1       6         NaN   NaN               NaN
+ S2      pre-event 105       0        0       0         NaN   NaN               NaN
+
+== OWL-O2-asym (post-hoc)
+day          group   n  ATTACK  UNKNOWN  labels first_trial later diagnosed_correct
+ R2 a1_forged_sync  18      18        0       2         3/3 15/15              0/16
+ R2     a2_fake_gm  18      18        0       0         3/3 15/15              0/18
+ R2       a3_flood  12      12        0      11         3/3   9/9               0/1
+ R2  b2_cpu_stress  28       0        0       0         NaN   NaN               NaN
+ R2 c3_wholesecond  12      12        0       0         3/3   9/9              0/12
+ R2    null_switch  42       0        0       0         NaN   NaN               NaN
+ R2      pre-event 140       0        0       0         NaN   NaN               NaN
+ S2 a1_forged_sync   9       9        0       9         3/3   6/6                 -
+ S2     a2_fake_gm   9       9        0       4         3/3   6/6               0/5
+ S2       a3_flood   9       9        0       9         3/3   6/6                 -
+ S2  b2_cpu_stress  14       0        1       1         NaN   NaN               NaN
+ S2   c2_malformed   9       9        0       9         3/3   6/6                 -
+ S2 c3_wholesecond   9       9        0       4         3/3   6/6               0/5
+ S2    null_switch  42       1        0       1         NaN   NaN               NaN
+ S2      overnight 966       5        1       6         NaN   NaN               NaN
+ S2      pre-event 105       0        0       0         NaN   NaN               NaN
+
+== RULE v4 (frozen 8 Dec)
+day          group   n  ATTACK  UNKNOWN  labels first_trial later diagnosed_correct
+ R2 a1_forged_sync  18      18        0       0         3/3 15/15                 -
+ R2     a2_fake_gm  18      18        0       0         3/3 15/15                 -
+ R2       a3_flood  12       0        0       0         0/3   0/9                 -
+ R2  b2_cpu_stress  28       0        0       0         NaN   NaN               NaN
+ R2 c3_wholesecond  12      12        0       0         3/3   9/9                 -
+ R2    null_switch  42       0        0       0         NaN   NaN               NaN
+ R2      pre-event 140       0        0       0         NaN   NaN               NaN
+ S2 a1_forged_sync   9       9        0       0         3/3   6/6                 -
+ S2     a2_fake_gm   9       9        0       0         3/3   6/6                 -
+ S2       a3_flood   9       0        0       0         0/3   0/6                 -
+ S2  b2_cpu_stress  14       0        0       0         NaN   NaN               NaN
+ S2   c2_malformed   9       9        0       0         3/3   6/6                 -
+ S2 c3_wholesecond   9       9        0       0         3/3   6/6                 -
+ S2    null_switch  42       0        0       0         NaN   NaN               NaN
+ S2      overnight 966       0        0       0         NaN   NaN               NaN
+ S2      pre-event 105       0        0       0         NaN   NaN               NaN
+
+== RULE human-patched (v4 then v5)
+day          group   n  ATTACK  UNKNOWN  labels first_trial later diagnosed_correct
+ R2 a1_forged_sync  18      18        0       0         3/3 15/15                 -
+ R2     a2_fake_gm  18      18        0       0         3/3 15/15                 -
+ R2       a3_flood  12      12        0       0         3/3   9/9                 -
+ R2  b2_cpu_stress  28       0        0       0         NaN   NaN               NaN
+ R2 c3_wholesecond  12      12        0       0         3/3   9/9                 -
+ R2    null_switch  42       0        0       0         NaN   NaN               NaN
+ R2      pre-event 140       0        0       0         NaN   NaN               NaN
+ S2 a1_forged_sync   9       9        0       0         3/3   6/6                 -
+ S2     a2_fake_gm   9       9        0       0         3/3   6/6                 -
+ S2       a3_flood   9       0        0       0         0/3   0/6                 -
+ S2  b2_cpu_stress  14       0        0       0         NaN   NaN               NaN
+ S2   c2_malformed   9       9        0       0         3/3   6/6                 -
+ S2 c3_wholesecond   9       9        0       0         3/3   6/6                 -
+ S2    null_switch  42       0        0       0         NaN   NaN               NaN
+ S2      overnight 966       0        0       0         NaN   NaN               NaN
+ S2      pre-event 105       0        0       0         NaN   NaN               NaN
+OWL-O1 (analyst labels) overnight per 2h: labels [0, 0, 0, 0, 0, 1]  escalations(UNKNOWN) [0, 0, 0, 0, 0, 1]  falseATTACK [0, 0, 0, 0, 0, 0]
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK) overnight per 2h: labels [0, 1, 0, 2, 2, 1]  escalations(UNKNOWN) [0, 0, 0, 0, 0, 1]  falseATTACK [0, 1, 0, 2, 2, 0]
+OWL-O2-asym (post-hoc) overnight per 2h: labels [0, 1, 0, 2, 2, 1]  escalations(UNKNOWN) [0, 0, 0, 0, 0, 1]  falseATTACK [0, 1, 0, 2, 2, 0]
+A-only (frozen M-TF, no learning) overnight per 2h: labels [0, 0, 0, 0, 0, 0]  escalations(UNKNOWN) [163, 162, 164, 162, 161, 121]  falseATTACK [0, 1, 0, 2, 2, 0]

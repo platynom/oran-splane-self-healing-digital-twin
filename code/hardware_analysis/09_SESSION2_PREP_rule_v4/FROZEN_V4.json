@@ -1,0 +1,60 @@
+{
+  "file_name": "decision_rule_v4.py",
+  "decision_rule_v4_sha256": "41a1c978fa0f0298e358e7485ec9d7361e6fe34436be8229be7201ee362d2464",
+  "decision_rule_base_copy_name": "decision_rule.py",
+  "decision_rule_base_copy_sha256": "c362e11072344161437aaae33b2902caf9bca57dfc33f653a9c2184edae8a985",
+  "parent_v3_name": "decision_rule_v3.py",
+  "parent_v3_sha256": "aa9417b701cc09dcf242a814cc136ce2acd561269389b7553618205997b7f330",
+  "frozen_at_utc": "2026-11-21T16:48:43.857079+00:00",
+  "test_results": {
+    "test_A": {
+      "total_runs": 168,
+      "v3_vs_v4_identical_verdict_hint_reasons": 168,
+      "v4_vs_stored_decision_v3_identical": 168,
+      "passed": true
+    },
+    "test_B": {
+      "total_c3_runs": 12,
+      "v4_attack_total": 12,
+      "v4_attack_a_wholesecond": 8,
+      "v4_attack_a_intercept_preempted": 4,
+      "v4_benign_count": 0,
+      "v4_matches_v3_end_to_end": 12,
+      "direct_detect_wholesecond_a_wholesecond": 12,
+      "passed": true,
+      "note": "All 12/12 C3_wholesecond runs return ATTACK under v4 with emulated_gm_identities=['020000fffe00000a'] (identical to v3: 8/12 A_wholesecond and 4/12 A_intercept where detect_removal fires before detect_wholesecond). Direct detect_wholesecond returns A_wholesecond on 12/12 runs ('leap61/59 asserted' still fires on all 12/12, while only the 'clockClass<=6 with timeTraceable/currentUtcOffsetValid=0' sub-clause is skipped)."
+    },
+    "test_C_summary": {
+      "total_runs": 168,
+      "attack_runs_total": 96,
+      "benign_ambiguous_runs_total": 72,
+      "attack_detections_lost": 0,
+      "v3_attack_detected": 95,
+      "v4_attack_detected": 95,
+      "passed": true
+    },
+    "test_D": {
+      "total_hw_segments": 328,
+      "verdict_counts": {
+        "BENIGN": 328
+      },
+      "benign_count": 328,
+      "attack_count": 0,
+      "unknown_count": 0,
+      "non_benign_segments": []
+    }
+  },
+  "statement": "frozen before session 2; no session-2 data existed at freeze time",
+  "prereg_session2_sha256": "c2632a7d6edd796ff6fe106dc7ad755562d29d559fe60fec832873b3c53221ea",
+  "context_session2_planned_sha256": "51c0afd3b63dd203c007a97f37fa2d0d60c4e4952d93cd05141ac5fbdb317855",
+  "context_session2_unplanned_sha256": "86527ec41852fd28da5314044f2c1c82e34c0682d11b4c8b195c6fbea01d4992",
+  "amendment_1": {
+    "timestamp_local": "2026-11-22T00:05:29+05:30",
+    "timestamp_utc": "2026-11-21T18:35:29Z",
+    "reason": "Session 2 GMs advertise clockClass 248, so the v4 exemption has no benefit in Session 2 and would suppress D3 on forged or replayed class-6 Announces carrying the real GM identity (e.g. A4 replay of a Session 1 slice). With an empty list v4 behaves identically to v3 in Session 2; the exemption remains in use for Session 1 re-analysis (Test D).",
+    "previous_prereg_session2_sha256": "45f23346723c7a2ce3538d6df3499bbd49ae1400b0146fde1a3837d932c2ec80",
+    "previous_context_session2_planned_sha256": "ecd0b59587ceff679538bba22b734d96d438d8ba13f7dc69b93fb36ee41fc9c7",
+    "previous_context_session2_unplanned_sha256": "f35cc3b84c14057eb4e6fc8a6b2bbbcb1b7fdd81cd5b71c6b5db5037303a7489",
+    "previous_frozen_v4_json_sha256": "73af4c7f77a42605a7354bc8121f26370c07c11984da7232aeff5eaa9d729490"
+  }
+}

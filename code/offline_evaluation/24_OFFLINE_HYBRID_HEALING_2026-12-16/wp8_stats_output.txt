@@ -1,0 +1,12 @@
+=== H1: hybrid_blind vs rule_blind, paired per attack segment (McNemar), by class and pooled ===
+           cls   n  rule_blind  hybrid_blind  hyb_gt_rule  rule_gt_hyb  mcnemar_p       diff_CI
+a1_forged_sync 270       0.941         0.941            0            0        NaN [+0.00,+0.00]
+    a2_fake_gm 270       0.981         0.996            4            0      0.125 [+0.00,+0.03]
+      a3_flood 180       0.000         1.000          180            0      0.000 [+1.00,+1.00]
+c3_wholesecond 180       0.000         0.000            0            0        NaN [+0.00,+0.00]
+        POOLED 900       0.577         0.781          184            0      0.000 [+0.16,+0.25]
+
+Holm-adjusted:
+       cls  mcnemar_p  holm_p
+  a3_flood      0.000   0.000
+a2_fake_gm      0.125   0.125

@@ -1,0 +1,20 @@
+{
+ "note": "healer_hw.py refuses to run if any of these differ",
+ "sha256": {
+  "healer_hw.py": "affaf6e9469b29d1ba81b50fad646eb4431b20acfb1a00e49ad6f4fbb5dc20b3",
+  "decision_rule_v5.py": "e0f03a9a06670f3fc6e1d04292de3f269d3f5281188f8458f863a29af06cd75c",
+  "frozen/decision_rule.py": "c362e11072344161437aaae33b2902caf9bca57dfc33f653a9c2184edae8a985",
+  "frozen/decision_rule_v4.py": "41a1c978fa0f0298e358e7485ec9d7361e6fe34436be8229be7201ee362d2464",
+  "frozen/ptp_deep_extract.py": "3e0fa9e9ba3a34bb56f26189705d60758ced0a0994a8486cbfe0f933715db780",
+  "provisioning_run1.json": "d9c3a217ffd259df3259949f22127fce36cd9a4d14dd2f394e328bd99b9915e5",
+  "provisioning_run2.json": "f8080dd1079e93f8aab3f43684f9f41a47adbe80473e92d36bc6eaf4b6389c29",
+  "context_run1_backupgm_v3.json": "3e77081eb9d0c5bb7a4553998eada63fe2476030b20f50ca06be48b73be8e991",
+  "context_run2_attack_v3.json": "365ad5f029eac46d905e61870d0c78d2fb352ba05bf3443d8b3242fed9a3f0ba",
+  "xdp/xdp_ptp_allowlist.c": "52097d6e05690726131857e45695b19cad69758522c4bf9ee8ca95ef6787fe7f",
+  "xdp/build_xdp.py": "4ecc79ca9dfd4b2eb569b78c191c02b5fbb5d1a9e5b5ad8ab902c736da6279d5",
+  "xdp/allowlist_run1.h": "5ef25d0a9b593a17d56042448f800ac44015145d3322ae02c48a6a46fe621055",
+  "xdp/allowlist_run2.h": "7a9ffeebaca56d27a270e04f32af73704d91f90e595876826897650f987190f3",
+  "xdp/xdp_ptp_allowlist_run1.o": "675f112e7b4d16350ded7617a1b47590bae08ab0c43c4a6f8787cb59cddca203",
+  "xdp/xdp_ptp_allowlist_run2.o": "82a6aa9776bc1ebed8e0c67b47fde02ec497458532365b10d5e50105e5d51bc9"
+ }
+}

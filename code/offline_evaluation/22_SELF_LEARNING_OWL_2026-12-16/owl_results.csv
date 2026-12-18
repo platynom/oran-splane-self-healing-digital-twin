@@ -1,0 +1,113 @@
+method,day,group,n,ATTACK,UNKNOWN,labels,first_trial,later,diagnosed_correct
+"A-only (frozen M-TF, no learning)",R2,a1_forged_sync,18,18,0,0,3/3,15/15,-
+"A-only (frozen M-TF, no learning)",R2,a2_fake_gm,18,18,0,0,3/3,15/15,-
+"A-only (frozen M-TF, no learning)",R2,a3_flood,12,12,0,0,3/3,9/9,-
+"A-only (frozen M-TF, no learning)",R2,b2_cpu_stress,28,0,28,0,,,
+"A-only (frozen M-TF, no learning)",R2,c3_wholesecond,12,12,0,0,3/3,9/9,-
+"A-only (frozen M-TF, no learning)",R2,null_switch,42,0,41,0,,,
+"A-only (frozen M-TF, no learning)",R2,pre-event,140,0,134,0,,,
+"A-only (frozen M-TF, no learning)",S2,a1_forged_sync,9,9,0,0,3/3,6/6,-
+"A-only (frozen M-TF, no learning)",S2,a2_fake_gm,9,9,0,0,3/3,6/6,-
+"A-only (frozen M-TF, no learning)",S2,a3_flood,9,9,0,0,3/3,6/6,-
+"A-only (frozen M-TF, no learning)",S2,b2_cpu_stress,14,0,14,0,,,
+"A-only (frozen M-TF, no learning)",S2,c2_malformed,9,9,0,0,3/3,6/6,-
+"A-only (frozen M-TF, no learning)",S2,c3_wholesecond,9,9,0,0,3/3,6/6,-
+"A-only (frozen M-TF, no learning)",S2,null_switch,42,1,40,0,,,
+"A-only (frozen M-TF, no learning)",S2,overnight,966,5,933,0,,,
+"A-only (frozen M-TF, no learning)",S2,pre-event,105,0,101,0,,,
+OWL-O1 (analyst labels),R2,a1_forged_sync,18,18,0,1,3/3,15/15,17/17
+OWL-O1 (analyst labels),R2,a2_fake_gm,18,18,0,0,3/3,15/15,18/18
+OWL-O1 (analyst labels),R2,a3_flood,12,12,0,0,3/3,9/9,12/12
+OWL-O1 (analyst labels),R2,b2_cpu_stress,28,0,0,0,,,
+OWL-O1 (analyst labels),R2,c3_wholesecond,12,12,0,0,3/3,9/9,12/12
+OWL-O1 (analyst labels),R2,null_switch,42,0,0,0,,,
+OWL-O1 (analyst labels),R2,pre-event,140,0,0,0,,,
+OWL-O1 (analyst labels),S2,a1_forged_sync,9,9,0,9,3/3,6/6,-
+OWL-O1 (analyst labels),S2,a2_fake_gm,9,9,0,4,3/3,6/6,5/5
+OWL-O1 (analyst labels),S2,a3_flood,9,9,0,1,3/3,6/6,8/8
+OWL-O1 (analyst labels),S2,b2_cpu_stress,14,0,1,1,,,
+OWL-O1 (analyst labels),S2,c2_malformed,9,0,0,0,0/3,0/6,-
+OWL-O1 (analyst labels),S2,c3_wholesecond,9,9,0,3,3/3,6/6,6/6
+OWL-O1 (analyst labels),S2,null_switch,42,0,0,0,,,
+OWL-O1 (analyst labels),S2,overnight,966,0,1,1,,,
+OWL-O1 (analyst labels),S2,pre-event,105,0,0,0,,,
+OWL-O2 (automatic outcome labels),R2,a1_forged_sync,18,18,0,0,3/3,15/15,0/18
+OWL-O2 (automatic outcome labels),R2,a2_fake_gm,18,18,0,0,3/3,15/15,0/18
+OWL-O2 (automatic outcome labels),R2,a3_flood,12,0,0,0,0/3,0/9,-
+OWL-O2 (automatic outcome labels),R2,b2_cpu_stress,28,0,0,0,,,
+OWL-O2 (automatic outcome labels),R2,c3_wholesecond,12,0,0,0,0/3,0/9,-
+OWL-O2 (automatic outcome labels),R2,null_switch,42,0,0,0,,,
+OWL-O2 (automatic outcome labels),R2,pre-event,140,0,0,0,,,
+OWL-O2 (automatic outcome labels),S2,a1_forged_sync,9,9,0,3,3/3,6/6,0/6
+OWL-O2 (automatic outcome labels),S2,a2_fake_gm,9,9,0,2,3/3,6/6,0/7
+OWL-O2 (automatic outcome labels),S2,a3_flood,9,1,0,1,1/3,0/6,-
+OWL-O2 (automatic outcome labels),S2,b2_cpu_stress,14,0,1,1,,,
+OWL-O2 (automatic outcome labels),S2,c2_malformed,9,0,0,0,0/3,0/6,-
+OWL-O2 (automatic outcome labels),S2,c3_wholesecond,9,0,0,0,0/3,0/6,-
+OWL-O2 (automatic outcome labels),S2,null_switch,42,0,0,0,,,
+OWL-O2 (automatic outcome labels),S2,overnight,966,0,1,1,,,
+OWL-O2 (automatic outcome labels),S2,pre-event,105,0,0,0,,,
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),R2,a1_forged_sync,18,18,0,1,3/3,15/15,17/17
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),R2,a2_fake_gm,18,18,0,0,3/3,15/15,18/18
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),R2,a3_flood,12,12,0,0,3/3,9/9,12/12
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),R2,b2_cpu_stress,28,0,0,0,,,
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),R2,c3_wholesecond,12,12,0,0,3/3,9/9,12/12
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),R2,null_switch,42,0,0,0,,,
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),R2,pre-event,140,0,0,0,,,
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),S2,a1_forged_sync,9,9,0,9,3/3,6/6,-
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),S2,a2_fake_gm,9,9,0,4,3/3,6/6,5/5
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),S2,a3_flood,9,9,0,1,3/3,6/6,8/8
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),S2,b2_cpu_stress,14,0,1,1,,,
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),S2,c2_malformed,9,9,0,1,3/3,6/6,8/8
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),S2,c3_wholesecond,9,9,0,3,3/3,6/6,6/6
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),S2,null_switch,42,1,0,1,,,
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),S2,overnight,966,5,1,6,,,
+OWL-O1-asym (post-hoc: benign memory cannot veto ATTACK),S2,pre-event,105,0,0,0,,,
+OWL-O2-asym (post-hoc),R2,a1_forged_sync,18,18,0,2,3/3,15/15,0/16
+OWL-O2-asym (post-hoc),R2,a2_fake_gm,18,18,0,0,3/3,15/15,0/18
+OWL-O2-asym (post-hoc),R2,a3_flood,12,12,0,11,3/3,9/9,0/1
+OWL-O2-asym (post-hoc),R2,b2_cpu_stress,28,0,0,0,,,
+OWL-O2-asym (post-hoc),R2,c3_wholesecond,12,12,0,0,3/3,9/9,0/12
+OWL-O2-asym (post-hoc),R2,null_switch,42,0,0,0,,,
+OWL-O2-asym (post-hoc),R2,pre-event,140,0,0,0,,,
+OWL-O2-asym (post-hoc),S2,a1_forged_sync,9,9,0,9,3/3,6/6,-
+OWL-O2-asym (post-hoc),S2,a2_fake_gm,9,9,0,4,3/3,6/6,0/5
+OWL-O2-asym (post-hoc),S2,a3_flood,9,9,0,9,3/3,6/6,-
+OWL-O2-asym (post-hoc),S2,b2_cpu_stress,14,0,1,1,,,
+OWL-O2-asym (post-hoc),S2,c2_malformed,9,9,0,9,3/3,6/6,-
+OWL-O2-asym (post-hoc),S2,c3_wholesecond,9,9,0,4,3/3,6/6,0/5
+OWL-O2-asym (post-hoc),S2,null_switch,42,1,0,1,,,
+OWL-O2-asym (post-hoc),S2,overnight,966,5,1,6,,,
+OWL-O2-asym (post-hoc),S2,pre-event,105,0,0,0,,,
+RULE v4 (frozen 8 Dec),R2,a1_forged_sync,18,18,0,0,3/3,15/15,-
+RULE v4 (frozen 8 Dec),R2,a2_fake_gm,18,18,0,0,3/3,15/15,-
+RULE v4 (frozen 8 Dec),R2,a3_flood,12,0,0,0,0/3,0/9,-
+RULE v4 (frozen 8 Dec),R2,b2_cpu_stress,28,0,0,0,,,
+RULE v4 (frozen 8 Dec),R2,c3_wholesecond,12,12,0,0,3/3,9/9,-
+RULE v4 (frozen 8 Dec),R2,null_switch,42,0,0,0,,,
+RULE v4 (frozen 8 Dec),R2,pre-event,140,0,0,0,,,
+RULE v4 (frozen 8 Dec),S2,a1_forged_sync,9,9,0,0,3/3,6/6,-
+RULE v4 (frozen 8 Dec),S2,a2_fake_gm,9,9,0,0,3/3,6/6,-
+RULE v4 (frozen 8 Dec),S2,a3_flood,9,0,0,0,0/3,0/6,-
+RULE v4 (frozen 8 Dec),S2,b2_cpu_stress,14,0,0,0,,,
+RULE v4 (frozen 8 Dec),S2,c2_malformed,9,9,0,0,3/3,6/6,-
+RULE v4 (frozen 8 Dec),S2,c3_wholesecond,9,9,0,0,3/3,6/6,-
+RULE v4 (frozen 8 Dec),S2,null_switch,42,0,0,0,,,
+RULE v4 (frozen 8 Dec),S2,overnight,966,0,0,0,,,
+RULE v4 (frozen 8 Dec),S2,pre-event,105,0,0,0,,,
+RULE human-patched (v4 then v5),R2,a1_forged_sync,18,18,0,0,3/3,15/15,-
+RULE human-patched (v4 then v5),R2,a2_fake_gm,18,18,0,0,3/3,15/15,-
+RULE human-patched (v4 then v5),R2,a3_flood,12,12,0,0,3/3,9/9,-
+RULE human-patched (v4 then v5),R2,b2_cpu_stress,28,0,0,0,,,
+RULE human-patched (v4 then v5),R2,c3_wholesecond,12,12,0,0,3/3,9/9,-
+RULE human-patched (v4 then v5),R2,null_switch,42,0,0,0,,,
+RULE human-patched (v4 then v5),R2,pre-event,140,0,0,0,,,
+RULE human-patched (v4 then v5),S2,a1_forged_sync,9,9,0,0,3/3,6/6,-
+RULE human-patched (v4 then v5),S2,a2_fake_gm,9,9,0,0,3/3,6/6,-
+RULE human-patched (v4 then v5),S2,a3_flood,9,0,0,0,0/3,0/6,-
+RULE human-patched (v4 then v5),S2,b2_cpu_stress,14,0,0,0,,,
+RULE human-patched (v4 then v5),S2,c2_malformed,9,9,0,0,3/3,6/6,-
+RULE human-patched (v4 then v5),S2,c3_wholesecond,9,9,0,0,3/3,6/6,-
+RULE human-patched (v4 then v5),S2,null_switch,42,0,0,0,,,
+RULE human-patched (v4 then v5),S2,overnight,966,0,0,0,,,
+RULE human-patched (v4 then v5),S2,pre-event,105,0,0,0,,,

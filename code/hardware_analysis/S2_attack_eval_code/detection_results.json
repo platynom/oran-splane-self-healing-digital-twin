@@ -1,0 +1,143 @@
+{
+ "E1_oneclass_IF_NET": {
+  "a1_forged_sync": 0.014,
+  "a2_fake_gm": 0.0,
+  "a3_flood": 0.0,
+  "c2_malformed": 0.0,
+  "c3_wholesecond": 0.0,
+  "benign_FPR": 0.0025,
+  "n_benign": 1224
+ },
+ "E1_oneclass_IF_VICTIM": {
+  "a1_forged_sync": 0.0,
+  "a2_fake_gm": 0.0,
+  "a3_flood": 0.014,
+  "c2_malformed": 0.042,
+  "c3_wholesecond": 0.042,
+  "benign_FPR": 0.0065,
+  "n_benign": 1224
+ },
+ "E1_oneclass_IF_NET+VICTIM": {
+  "a1_forged_sync": 0.042,
+  "a2_fake_gm": 0.0,
+  "a3_flood": 0.014,
+  "c2_malformed": 0.014,
+  "c3_wholesecond": 0.0,
+  "benign_FPR": 0.0057,
+  "n_benign": 1224
+ },
+ "E2_supervised_HGB_NET_exactclass": {
+  "a1_forged_sync": 1.0,
+  "a2_fake_gm": 1.0,
+  "a3_flood": 1.0,
+  "c2_malformed": 1.0,
+  "c3_wholesecond": 1.0,
+  "benign_FPR": 0.0
+ },
+ "E2_supervised_HGB_VICTIM_exactclass": {
+  "a1_forged_sync": 1.0,
+  "a2_fake_gm": 1.0,
+  "a3_flood": 1.0,
+  "c2_malformed": 0.014,
+  "c3_wholesecond": 0.833,
+  "benign_FPR": 0.0065
+ },
+ "E2_supervised_HGB_NET+VICTIM_exactclass": {
+  "a1_forged_sync": 1.0,
+  "a2_fake_gm": 1.0,
+  "a3_flood": 1.0,
+  "c2_malformed": 1.0,
+  "c3_wholesecond": 1.0,
+  "benign_FPR": 0.0
+ },
+ "E3_openset_HGB_NET": {
+  "a1_forged_sync": 1.0,
+  "FPR_when_a1_forged_sync_held": 0.0,
+  "a2_fake_gm": 1.0,
+  "FPR_when_a2_fake_gm_held": 0.0,
+  "a3_flood": 1.0,
+  "FPR_when_a3_flood_held": 0.0,
+  "c2_malformed": 0.0,
+  "FPR_when_c2_malformed_held": 0.0,
+  "c3_wholesecond": 0.0,
+  "FPR_when_c3_wholesecond_held": 0.0
+ },
+ "E3_openset_HGB_VICTIM": {
+  "a1_forged_sync": 0.0,
+  "FPR_when_a1_forged_sync_held": 0.0049,
+  "a2_fake_gm": 0.667,
+  "FPR_when_a2_fake_gm_held": 0.0033,
+  "a3_flood": 0.153,
+  "FPR_when_a3_flood_held": 0.0041,
+  "c2_malformed": 0.0,
+  "FPR_when_c2_malformed_held": 0.0,
+  "c3_wholesecond": 0.181,
+  "FPR_when_c3_wholesecond_held": 0.0049
+ },
+ "E3_openset_HGB_NET+VICTIM": {
+  "a1_forged_sync": 1.0,
+  "FPR_when_a1_forged_sync_held": 0.0,
+  "a2_fake_gm": 1.0,
+  "FPR_when_a2_fake_gm_held": 0.0,
+  "a3_flood": 0.0,
+  "FPR_when_a3_flood_held": 0.0,
+  "c2_malformed": 0.0,
+  "FPR_when_c2_malformed_held": 0.0,
+  "c3_wholesecond": 0.0,
+  "FPR_when_c3_wholesecond_held": 0.0
+ },
+ "E1b_oneclass_envelope_NET": {
+  "a1_forged_sync": 1.0,
+  "a2_fake_gm": 1.0,
+  "a3_flood": 1.0,
+  "c2_malformed": 1.0,
+  "c3_wholesecond": 1.0,
+  "benign_FPR": 0.0016,
+  "n_benign": 1224
+ },
+ "E1c_oneclass_kNN_NET": {
+  "a1_forged_sync": 1.0,
+  "a2_fake_gm": 1.0,
+  "a3_flood": 1.0,
+  "c2_malformed": 1.0,
+  "c3_wholesecond": 1.0,
+  "benign_FPR": 0.0065,
+  "n_benign": 1224
+ },
+ "E1b_oneclass_envelope_VICTIM": {
+  "a1_forged_sync": 1.0,
+  "a2_fake_gm": 1.0,
+  "a3_flood": 1.0,
+  "c2_malformed": 0.0,
+  "c3_wholesecond": 1.0,
+  "benign_FPR": 0.0033,
+  "n_benign": 1224
+ },
+ "E1c_oneclass_kNN_VICTIM": {
+  "a1_forged_sync": 1.0,
+  "a2_fake_gm": 1.0,
+  "a3_flood": 1.0,
+  "c2_malformed": 0.014,
+  "c3_wholesecond": 1.0,
+  "benign_FPR": 0.0082,
+  "n_benign": 1224
+ },
+ "E1b_oneclass_envelope_NET+VICTIM": {
+  "a1_forged_sync": 1.0,
+  "a2_fake_gm": 1.0,
+  "a3_flood": 1.0,
+  "c2_malformed": 1.0,
+  "c3_wholesecond": 1.0,
+  "benign_FPR": 0.0049,
+  "n_benign": 1224
+ },
+ "E1c_oneclass_kNN_NET+VICTIM": {
+  "a1_forged_sync": 1.0,
+  "a2_fake_gm": 1.0,
+  "a3_flood": 1.0,
+  "c2_malformed": 1.0,
+  "c3_wholesecond": 1.0,
+  "benign_FPR": 0.0074,
+  "n_benign": 1224
+ }
+}

@@ -1,0 +1,660 @@
+[
+ {
+  "variant": "duty5",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.07,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "duty5",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 1.07,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "duty5",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 7.0,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "duty5",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 6.0,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (prio1); attack in pro"
+  ],
+  "shield_alerts": 24
+ },
+ {
+  "variant": "duty5",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.02,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "duty5",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.02,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "duty5",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A_wholesecond) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "duty5",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (timeprop); attack in "
+  ],
+  "shield_alerts": 24
+ },
+ {
+  "variant": "legalcontent",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.07,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "legalcontent",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 1.07,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "legalcontent",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 3.0,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "legalcontent",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.0,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "legalcontent",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.02,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "legalcontent",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.02,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "legalcontent",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "legalcontent",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "orig",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.07,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "orig",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 1.07,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "orig",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 3.0,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "orig",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.0,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (prio1); attack in pro"
+  ],
+  "shield_alerts": 121
+ },
+ {
+  "variant": "orig",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.02,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "orig",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.02,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "orig",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A_wholesecond) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "orig",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (timeprop); attack in "
+  ],
+  "shield_alerts": 121
+ },
+ {
+  "variant": "spoofid",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofid",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofid",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A1) with no isolatable source",
+   "ATTACK (A5) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofid",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (prio1); attack in pro"
+  ],
+  "shield_alerts": 121
+ },
+ {
+  "variant": "spoofid",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofid",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofid",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A_wholesecond) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofid",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (timeprop); attack in "
+  ],
+  "shield_alerts": 121
+ },
+ {
+  "variant": "spoofmac",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A3) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofmac",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A3) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofmac",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A1) with no isolatable source; guard held provisioned ['2c:58:"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofmac",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (prio1); attack in pro",
+   "ATTACK (A2) with no isolatable source; guard held provisioned ['2c:58:"
+  ],
+  "shield_alerts": 121
+ },
+ {
+  "variant": "spoofmac",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofmac",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofmac",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A_wholesecond) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "spoofmac",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (timeprop); attack in "
+  ],
+  "shield_alerts": 121
+ },
+ {
+  "variant": "thin10",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.07,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "thin10",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 1.07,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "thin10",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 4.0,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "thin10",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 3.0,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (prio1); attack in pro"
+  ],
+  "shield_alerts": 23
+ },
+ {
+  "variant": "thin10",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v1",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.02,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "thin10",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v2",
+  "acted": true,
+  "targets": [
+   "8c:dc:d4:54:1d:1f"
+  ],
+  "act_after_inj_mark": 2.02,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "thin10",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A_wholesecond) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "thin10",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "content shield is blocking protocol-illegal PTP (timeprop); attack in "
+  ],
+  "shield_alerts": 48
+ },
+ {
+  "variant": "worst",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A3) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "worst",
+  "trial": "a1_forged_sync_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A3) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "worst",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A3) with no isolatable source",
+   "ATTACK (A1) with no isolatable source"
+  ],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "worst",
+  "trial": "a2_fake_gm_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [
+   "ATTACK (A3) with no isolatable source",
+   "content shield is blocking protocol-illegal PTP (prio1); attack in pro"
+  ],
+  "shield_alerts": 5
+ },
+ {
+  "variant": "worst",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "worst",
+  "trial": "a3_flood_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "worst",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v1",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ },
+ {
+  "variant": "worst",
+  "trial": "c3_wholesecond_r1_ON",
+  "healer": "v2",
+  "acted": false,
+  "targets": [],
+  "act_after_inj_mark": null,
+  "escalations": [],
+  "shield_alerts": 0
+ }
+]

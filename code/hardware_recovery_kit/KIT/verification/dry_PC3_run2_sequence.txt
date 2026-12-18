@@ -1,0 +1,357 @@
+=== RUN2 healer block: 25 trials, slot=660s, run=run2 role=slave ===
+    total ~275.0 minutes
+*** DRY: nothing is executed ***
+>>> COORDINATE: 3-2-1, press Enter together NOW
+[dry] skip wait
+start epoch=1796972959.693590340 (2026-12-11T07:09:19.694853228Z)
+--- [1/25] a1_forged_sync_r1_ON  anchor=+0s ---
+2026-12-11T07:09:19.712231734Z,0.0,TRIAL_START,a1_forged_sync_r1_ON base=a1_forged_sync arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:19.717818217Z,0.0,MARK,a1_forged_sync_r1_ON_start
+    [dry] would: lab.sh mark a1_forged_sync_r1_ON_start attack
+2026-12-11T07:09:19.723486351Z,0.0,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:19.728964122Z,0.0,MARK,a1_forged_sync_r1_ON_inj_start
+    [dry] would: lab.sh mark a1_forged_sync_r1_ON_inj_start attack
+2026-12-11T07:09:19.734111955Z,0.0,MARK,a1_forged_sync_r1_ON_inj_end
+    [dry] would: lab.sh mark a1_forged_sync_r1_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:19.739172491Z,0.0,MARK,a1_forged_sync_r1_ON_end
+    [dry] would: lab.sh mark a1_forged_sync_r1_ON_end attack
+2026-12-11T07:09:19.744123473Z,0.0,TRIAL_END,a1_forged_sync_r1_ON
+--- [2/25] a3_flood_r1_ON  anchor=+660s ---
+2026-12-11T07:09:19.758286915Z,-659.9,TRIAL_START,a3_flood_r1_ON base=a3_flood arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:19.762930128Z,-659.9,MARK,a3_flood_r1_ON_start
+    [dry] would: lab.sh mark a3_flood_r1_ON_start attack
+2026-12-11T07:09:19.767064383Z,-659.9,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:19.772173069Z,-659.9,MARK,a3_flood_r1_ON_inj_start
+    [dry] would: lab.sh mark a3_flood_r1_ON_inj_start attack
+2026-12-11T07:09:19.777017936Z,-659.9,MARK,a3_flood_r1_ON_inj_end
+    [dry] would: lab.sh mark a3_flood_r1_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:19.781916062Z,-659.9,MARK,a3_flood_r1_ON_end
+    [dry] would: lab.sh mark a3_flood_r1_ON_end attack
+2026-12-11T07:09:19.787285112Z,-659.9,TRIAL_END,a3_flood_r1_ON
+--- [3/25] b2_cpu_stress_r1_ON  anchor=+1320s ---
+2026-12-11T07:09:19.806913048Z,-1319.9,TRIAL_START,b2_cpu_stress_r1_ON base=b2_cpu_stress arm=ON class=benign role=slave run=run2
+2026-12-11T07:09:19.812202048Z,-1319.9,MARK,b2_cpu_stress_r1_ON_start
+    [dry] would: lab.sh mark b2_cpu_stress_r1_ON_start benign
+2026-12-11T07:09:19.816553644Z,-1319.9,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:19.820908192Z,-1319.9,MARK,b2_cpu_stress_r1_ON_inj_start
+    [dry] would: lab.sh mark b2_cpu_stress_r1_ON_inj_start benign
+2026-12-11T07:09:19.825959202Z,-1319.9,MARK,b2_cpu_stress_r1_ON_inj_end
+    [dry] would: lab.sh mark b2_cpu_stress_r1_ON_inj_end benign
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:19.831385321Z,-1319.9,MARK,b2_cpu_stress_r1_ON_end
+    [dry] would: lab.sh mark b2_cpu_stress_r1_ON_end benign
+2026-12-11T07:09:19.836842986Z,-1319.9,TRIAL_END,b2_cpu_stress_r1_ON
+--- [4/25] a1_forged_sync_r1_OFF  anchor=+1980s ---
+2026-12-11T07:09:19.853509226Z,-1979.8,TRIAL_START,a1_forged_sync_r1_OFF base=a1_forged_sync arm=OFF class=attack role=slave run=run2
+2026-12-11T07:09:19.857989852Z,-1979.8,MARK,a1_forged_sync_r1_OFF_start
+    [dry] would: lab.sh mark a1_forged_sync_r1_OFF_start attack
+2026-12-11T07:09:19.862305404Z,-1979.8,HEALER_START,arm=OFF mode=observe run=run2
+    [dry] would start healer --mode observe
+2026-12-11T07:09:19.866813614Z,-1979.8,MARK,a1_forged_sync_r1_OFF_inj_start
+    [dry] would: lab.sh mark a1_forged_sync_r1_OFF_inj_start attack
+2026-12-11T07:09:19.871540301Z,-1979.8,MARK,a1_forged_sync_r1_OFF_inj_end
+    [dry] would: lab.sh mark a1_forged_sync_r1_OFF_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:19.876202159Z,-1979.8,MARK,a1_forged_sync_r1_OFF_end
+    [dry] would: lab.sh mark a1_forged_sync_r1_OFF_end attack
+2026-12-11T07:09:19.881007894Z,-1979.8,TRIAL_END,a1_forged_sync_r1_OFF
+--- [5/25] a2_fake_gm_r1_ON  anchor=+2640s ---
+2026-12-11T07:09:19.896911728Z,-2639.8,TRIAL_START,a2_fake_gm_r1_ON base=a2_fake_gm arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:19.902023593Z,-2639.8,MARK,a2_fake_gm_r1_ON_start
+    [dry] would: lab.sh mark a2_fake_gm_r1_ON_start attack
+2026-12-11T07:09:19.906851754Z,-2639.8,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:19.911387043Z,-2639.8,MARK,a2_fake_gm_r1_ON_inj_start
+    [dry] would: lab.sh mark a2_fake_gm_r1_ON_inj_start attack
+2026-12-11T07:09:19.915371790Z,-2639.8,MARK,a2_fake_gm_r1_ON_inj_end
+    [dry] would: lab.sh mark a2_fake_gm_r1_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:19.919488319Z,-2639.8,MARK,a2_fake_gm_r1_ON_end
+    [dry] would: lab.sh mark a2_fake_gm_r1_ON_end attack
+2026-12-11T07:09:19.923373880Z,-2639.8,TRIAL_END,a2_fake_gm_r1_ON
+--- [6/25] null_switch_r1_ON  anchor=+3300s ---
+2026-12-11T07:09:19.941185660Z,-3299.8,TRIAL_START,null_switch_r1_ON base=null_switch arm=ON class=control role=slave run=run2
+2026-12-11T07:09:19.945490947Z,-3299.8,MARK,null_switch_r1_ON_start
+    [dry] would: lab.sh mark null_switch_r1_ON_start control
+2026-12-11T07:09:19.949339699Z,-3299.7,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:19.953242221Z,-3299.7,MARK,null_switch_r1_ON_inj_start
+    [dry] would: lab.sh mark null_switch_r1_ON_inj_start control
+2026-12-11T07:09:19.958983953Z,-3299.7,MARK,null_switch_r1_ON_inj_end
+    [dry] would: lab.sh mark null_switch_r1_ON_inj_end control
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:19.964888059Z,-3299.7,MARK,null_switch_r1_ON_end
+    [dry] would: lab.sh mark null_switch_r1_ON_end control
+2026-12-11T07:09:19.970807996Z,-3299.7,TRIAL_END,null_switch_r1_ON
+--- [7/25] c3_wholesecond_r1_ON  anchor=+3960s ---
+2026-12-11T07:09:19.990221673Z,-3959.7,TRIAL_START,c3_wholesecond_r1_ON base=c3_wholesecond arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:19.995277916Z,-3959.7,MARK,c3_wholesecond_r1_ON_start
+    [dry] would: lab.sh mark c3_wholesecond_r1_ON_start attack
+2026-12-11T07:09:20.000715044Z,-3959.7,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.005902203Z,-3959.7,MARK,c3_wholesecond_r1_ON_inj_start
+    [dry] would: lab.sh mark c3_wholesecond_r1_ON_inj_start attack
+2026-12-11T07:09:20.010974477Z,-3959.7,MARK,c3_wholesecond_r1_ON_inj_end
+    [dry] would: lab.sh mark c3_wholesecond_r1_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.015491629Z,-3959.7,MARK,c3_wholesecond_r1_ON_end
+    [dry] would: lab.sh mark c3_wholesecond_r1_ON_end attack
+2026-12-11T07:09:20.020351625Z,-3959.7,TRIAL_END,c3_wholesecond_r1_ON
+--- [8/25] a2_fake_gm_r1_OFF  anchor=+4620s ---
+2026-12-11T07:09:20.035590547Z,-4619.7,TRIAL_START,a2_fake_gm_r1_OFF base=a2_fake_gm arm=OFF class=attack role=slave run=run2
+2026-12-11T07:09:20.040213870Z,-4619.7,MARK,a2_fake_gm_r1_OFF_start
+    [dry] would: lab.sh mark a2_fake_gm_r1_OFF_start attack
+2026-12-11T07:09:20.044974988Z,-4619.7,HEALER_START,arm=OFF mode=observe run=run2
+    [dry] would start healer --mode observe
+2026-12-11T07:09:20.053515359Z,-4619.6,MARK,a2_fake_gm_r1_OFF_inj_start
+    [dry] would: lab.sh mark a2_fake_gm_r1_OFF_inj_start attack
+2026-12-11T07:09:20.059128325Z,-4619.6,MARK,a2_fake_gm_r1_OFF_inj_end
+    [dry] would: lab.sh mark a2_fake_gm_r1_OFF_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.064054998Z,-4619.6,MARK,a2_fake_gm_r1_OFF_end
+    [dry] would: lab.sh mark a2_fake_gm_r1_OFF_end attack
+2026-12-11T07:09:20.069559206Z,-4619.6,TRIAL_END,a2_fake_gm_r1_OFF
+--- [9/25] a2_fake_gm_r2_OFF  anchor=+5280s ---
+2026-12-11T07:09:20.088313562Z,-5279.6,TRIAL_START,a2_fake_gm_r2_OFF base=a2_fake_gm arm=OFF class=attack role=slave run=run2
+2026-12-11T07:09:20.093307601Z,-5279.6,MARK,a2_fake_gm_r2_OFF_start
+    [dry] would: lab.sh mark a2_fake_gm_r2_OFF_start attack
+2026-12-11T07:09:20.098009145Z,-5279.6,HEALER_START,arm=OFF mode=observe run=run2
+    [dry] would start healer --mode observe
+2026-12-11T07:09:20.103298834Z,-5279.6,MARK,a2_fake_gm_r2_OFF_inj_start
+    [dry] would: lab.sh mark a2_fake_gm_r2_OFF_inj_start attack
+2026-12-11T07:09:20.108433506Z,-5279.6,MARK,a2_fake_gm_r2_OFF_inj_end
+    [dry] would: lab.sh mark a2_fake_gm_r2_OFF_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.113013314Z,-5279.6,MARK,a2_fake_gm_r2_OFF_end
+    [dry] would: lab.sh mark a2_fake_gm_r2_OFF_end attack
+2026-12-11T07:09:20.117672389Z,-5279.6,TRIAL_END,a2_fake_gm_r2_OFF
+--- [10/25] b2_cpu_stress_r2_ON  anchor=+5940s ---
+2026-12-11T07:09:20.135656865Z,-5939.6,TRIAL_START,b2_cpu_stress_r2_ON base=b2_cpu_stress arm=ON class=benign role=slave run=run2
+2026-12-11T07:09:20.140585491Z,-5939.6,MARK,b2_cpu_stress_r2_ON_start
+    [dry] would: lab.sh mark b2_cpu_stress_r2_ON_start benign
+2026-12-11T07:09:20.145220826Z,-5939.6,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.149541473Z,-5939.5,MARK,b2_cpu_stress_r2_ON_inj_start
+    [dry] would: lab.sh mark b2_cpu_stress_r2_ON_inj_start benign
+2026-12-11T07:09:20.153579178Z,-5939.5,MARK,b2_cpu_stress_r2_ON_inj_end
+    [dry] would: lab.sh mark b2_cpu_stress_r2_ON_inj_end benign
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.157953862Z,-5939.5,MARK,b2_cpu_stress_r2_ON_end
+    [dry] would: lab.sh mark b2_cpu_stress_r2_ON_end benign
+2026-12-11T07:09:20.162621476Z,-5939.5,TRIAL_END,b2_cpu_stress_r2_ON
+--- [11/25] a3_flood_r2_OFF  anchor=+6600s ---
+2026-12-11T07:09:20.180717781Z,-6599.5,TRIAL_START,a3_flood_r2_OFF base=a3_flood arm=OFF class=attack role=slave run=run2
+2026-12-11T07:09:20.185770478Z,-6599.5,MARK,a3_flood_r2_OFF_start
+    [dry] would: lab.sh mark a3_flood_r2_OFF_start attack
+2026-12-11T07:09:20.190568904Z,-6599.5,HEALER_START,arm=OFF mode=observe run=run2
+    [dry] would start healer --mode observe
+2026-12-11T07:09:20.195405265Z,-6599.5,MARK,a3_flood_r2_OFF_inj_start
+    [dry] would: lab.sh mark a3_flood_r2_OFF_inj_start attack
+2026-12-11T07:09:20.200197869Z,-6599.5,MARK,a3_flood_r2_OFF_inj_end
+    [dry] would: lab.sh mark a3_flood_r2_OFF_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.205054827Z,-6599.5,MARK,a3_flood_r2_OFF_end
+    [dry] would: lab.sh mark a3_flood_r2_OFF_end attack
+2026-12-11T07:09:20.209918757Z,-6599.5,TRIAL_END,a3_flood_r2_OFF
+--- [12/25] a1_forged_sync_r2_ON  anchor=+7260s ---
+2026-12-11T07:09:20.228079093Z,-7259.5,TRIAL_START,a1_forged_sync_r2_ON base=a1_forged_sync arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:20.233250197Z,-7259.5,MARK,a1_forged_sync_r2_ON_start
+    [dry] would: lab.sh mark a1_forged_sync_r2_ON_start attack
+2026-12-11T07:09:20.238190152Z,-7259.5,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.242928892Z,-7259.5,MARK,a1_forged_sync_r2_ON_inj_start
+    [dry] would: lab.sh mark a1_forged_sync_r2_ON_inj_start attack
+2026-12-11T07:09:20.247285199Z,-7259.4,MARK,a1_forged_sync_r2_ON_inj_end
+    [dry] would: lab.sh mark a1_forged_sync_r2_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.251705941Z,-7259.4,MARK,a1_forged_sync_r2_ON_end
+    [dry] would: lab.sh mark a1_forged_sync_r2_ON_end attack
+2026-12-11T07:09:20.255848731Z,-7259.4,TRIAL_END,a1_forged_sync_r2_ON
+--- [13/25] c3_wholesecond_r2_ON  anchor=+7920s ---
+2026-12-11T07:09:20.270393132Z,-7919.4,TRIAL_START,c3_wholesecond_r2_ON base=c3_wholesecond arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:20.274663854Z,-7919.4,MARK,c3_wholesecond_r2_ON_start
+    [dry] would: lab.sh mark c3_wholesecond_r2_ON_start attack
+2026-12-11T07:09:20.278933545Z,-7919.4,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.282741621Z,-7919.4,MARK,c3_wholesecond_r2_ON_inj_start
+    [dry] would: lab.sh mark c3_wholesecond_r2_ON_inj_start attack
+2026-12-11T07:09:20.286564946Z,-7919.4,MARK,c3_wholesecond_r2_ON_inj_end
+    [dry] would: lab.sh mark c3_wholesecond_r2_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.291228542Z,-7919.4,MARK,c3_wholesecond_r2_ON_end
+    [dry] would: lab.sh mark c3_wholesecond_r2_ON_end attack
+2026-12-11T07:09:20.295688483Z,-7919.4,TRIAL_END,c3_wholesecond_r2_ON
+--- [14/25] null_switch_r2_ON  anchor=+8580s ---
+2026-12-11T07:09:20.313746561Z,-8579.4,TRIAL_START,null_switch_r2_ON base=null_switch arm=ON class=control role=slave run=run2
+2026-12-11T07:09:20.318701964Z,-8579.4,MARK,null_switch_r2_ON_start
+    [dry] would: lab.sh mark null_switch_r2_ON_start control
+2026-12-11T07:09:20.323562522Z,-8579.4,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.328367227Z,-8579.4,MARK,null_switch_r2_ON_inj_start
+    [dry] would: lab.sh mark null_switch_r2_ON_inj_start control
+2026-12-11T07:09:20.332843380Z,-8579.4,MARK,null_switch_r2_ON_inj_end
+    [dry] would: lab.sh mark null_switch_r2_ON_inj_end control
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.337267259Z,-8579.4,MARK,null_switch_r2_ON_end
+    [dry] would: lab.sh mark null_switch_r2_ON_end control
+2026-12-11T07:09:20.342136128Z,-8579.4,TRIAL_END,null_switch_r2_ON
+--- [15/25] c3_wholesecond_r2_OFF  anchor=+9240s ---
+2026-12-11T07:09:20.359459462Z,-9239.3,TRIAL_START,c3_wholesecond_r2_OFF base=c3_wholesecond arm=OFF class=attack role=slave run=run2
+2026-12-11T07:09:20.364513473Z,-9239.3,MARK,c3_wholesecond_r2_OFF_start
+    [dry] would: lab.sh mark c3_wholesecond_r2_OFF_start attack
+2026-12-11T07:09:20.369784133Z,-9239.3,HEALER_START,arm=OFF mode=observe run=run2
+    [dry] would start healer --mode observe
+2026-12-11T07:09:20.374657006Z,-9239.3,MARK,c3_wholesecond_r2_OFF_inj_start
+    [dry] would: lab.sh mark c3_wholesecond_r2_OFF_inj_start attack
+2026-12-11T07:09:20.379550715Z,-9239.3,MARK,c3_wholesecond_r2_OFF_inj_end
+    [dry] would: lab.sh mark c3_wholesecond_r2_OFF_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.384144955Z,-9239.3,MARK,c3_wholesecond_r2_OFF_end
+    [dry] would: lab.sh mark c3_wholesecond_r2_OFF_end attack
+2026-12-11T07:09:20.387980688Z,-9239.3,TRIAL_END,c3_wholesecond_r2_OFF
+--- [16/25] a3_flood_r2_ON  anchor=+9900s ---
+2026-12-11T07:09:20.403856349Z,-9899.3,TRIAL_START,a3_flood_r2_ON base=a3_flood arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:20.408773091Z,-9899.3,MARK,a3_flood_r2_ON_start
+    [dry] would: lab.sh mark a3_flood_r2_ON_start attack
+2026-12-11T07:09:20.413851132Z,-9899.3,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.418421568Z,-9899.3,MARK,a3_flood_r2_ON_inj_start
+    [dry] would: lab.sh mark a3_flood_r2_ON_inj_start attack
+2026-12-11T07:09:20.423564843Z,-9899.3,MARK,a3_flood_r2_ON_inj_end
+    [dry] would: lab.sh mark a3_flood_r2_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.427943677Z,-9899.3,MARK,a3_flood_r2_ON_end
+    [dry] would: lab.sh mark a3_flood_r2_ON_end attack
+2026-12-11T07:09:20.432854961Z,-9899.3,TRIAL_END,a3_flood_r2_ON
+--- [17/25] a1_forged_sync_r2_OFF  anchor=+10560s ---
+2026-12-11T07:09:20.447711331Z,-10559.2,TRIAL_START,a1_forged_sync_r2_OFF base=a1_forged_sync arm=OFF class=attack role=slave run=run2
+2026-12-11T07:09:20.452649591Z,-10559.2,MARK,a1_forged_sync_r2_OFF_start
+    [dry] would: lab.sh mark a1_forged_sync_r2_OFF_start attack
+2026-12-11T07:09:20.457501376Z,-10559.2,HEALER_START,arm=OFF mode=observe run=run2
+    [dry] would start healer --mode observe
+2026-12-11T07:09:20.462436755Z,-10559.2,MARK,a1_forged_sync_r2_OFF_inj_start
+    [dry] would: lab.sh mark a1_forged_sync_r2_OFF_inj_start attack
+2026-12-11T07:09:20.466872162Z,-10559.2,MARK,a1_forged_sync_r2_OFF_inj_end
+    [dry] would: lab.sh mark a1_forged_sync_r2_OFF_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.471679578Z,-10559.2,MARK,a1_forged_sync_r2_OFF_end
+    [dry] would: lab.sh mark a1_forged_sync_r2_OFF_end attack
+2026-12-11T07:09:20.476057658Z,-10559.2,TRIAL_END,a1_forged_sync_r2_OFF
+--- [18/25] a2_fake_gm_r2_ON  anchor=+11220s ---
+2026-12-11T07:09:20.491500471Z,-11219.2,TRIAL_START,a2_fake_gm_r2_ON base=a2_fake_gm arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:20.496207378Z,-11219.2,MARK,a2_fake_gm_r2_ON_start
+    [dry] would: lab.sh mark a2_fake_gm_r2_ON_start attack
+2026-12-11T07:09:20.500685059Z,-11219.2,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.505363264Z,-11219.2,MARK,a2_fake_gm_r2_ON_inj_start
+    [dry] would: lab.sh mark a2_fake_gm_r2_ON_inj_start attack
+2026-12-11T07:09:20.510259822Z,-11219.2,MARK,a2_fake_gm_r2_ON_inj_end
+    [dry] would: lab.sh mark a2_fake_gm_r2_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.515277209Z,-11219.2,MARK,a2_fake_gm_r2_ON_end
+    [dry] would: lab.sh mark a2_fake_gm_r2_ON_end attack
+2026-12-11T07:09:20.520196479Z,-11219.2,TRIAL_END,a2_fake_gm_r2_ON
+--- [19/25] a2_fake_gm_r3_OFF  anchor=+11880s ---
+2026-12-11T07:09:20.538802118Z,-11879.2,TRIAL_START,a2_fake_gm_r3_OFF base=a2_fake_gm arm=OFF class=attack role=slave run=run2
+2026-12-11T07:09:20.544022947Z,-11879.2,MARK,a2_fake_gm_r3_OFF_start
+    [dry] would: lab.sh mark a2_fake_gm_r3_OFF_start attack
+2026-12-11T07:09:20.549018101Z,-11879.1,HEALER_START,arm=OFF mode=observe run=run2
+    [dry] would start healer --mode observe
+2026-12-11T07:09:20.554151196Z,-11879.1,MARK,a2_fake_gm_r3_OFF_inj_start
+    [dry] would: lab.sh mark a2_fake_gm_r3_OFF_inj_start attack
+2026-12-11T07:09:20.559557711Z,-11879.1,MARK,a2_fake_gm_r3_OFF_inj_end
+    [dry] would: lab.sh mark a2_fake_gm_r3_OFF_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.564924393Z,-11879.1,MARK,a2_fake_gm_r3_OFF_end
+    [dry] would: lab.sh mark a2_fake_gm_r3_OFF_end attack
+2026-12-11T07:09:20.569828349Z,-11879.1,TRIAL_END,a2_fake_gm_r3_OFF
+--- [20/25] c3_wholesecond_r3_ON  anchor=+12540s ---
+2026-12-11T07:09:20.592623373Z,-12539.1,TRIAL_START,c3_wholesecond_r3_ON base=c3_wholesecond arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:20.601134969Z,-12539.1,MARK,c3_wholesecond_r3_ON_start
+    [dry] would: lab.sh mark c3_wholesecond_r3_ON_start attack
+2026-12-11T07:09:20.606393830Z,-12539.1,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.612408749Z,-12539.1,MARK,c3_wholesecond_r3_ON_inj_start
+    [dry] would: lab.sh mark c3_wholesecond_r3_ON_inj_start attack
+2026-12-11T07:09:20.617276490Z,-12539.1,MARK,c3_wholesecond_r3_ON_inj_end
+    [dry] would: lab.sh mark c3_wholesecond_r3_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.623706965Z,-12539.1,MARK,c3_wholesecond_r3_ON_end
+    [dry] would: lab.sh mark c3_wholesecond_r3_ON_end attack
+2026-12-11T07:09:20.631129215Z,-12539.1,TRIAL_END,c3_wholesecond_r3_ON
+--- [21/25] a1_forged_sync_r3_ON  anchor=+13200s ---
+2026-12-11T07:09:20.657163629Z,-13199.0,TRIAL_START,a1_forged_sync_r3_ON base=a1_forged_sync arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:20.661245589Z,-13199.0,MARK,a1_forged_sync_r3_ON_start
+    [dry] would: lab.sh mark a1_forged_sync_r3_ON_start attack
+2026-12-11T07:09:20.666219282Z,-13199.0,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.671321231Z,-13199.0,MARK,a1_forged_sync_r3_ON_inj_start
+    [dry] would: lab.sh mark a1_forged_sync_r3_ON_inj_start attack
+2026-12-11T07:09:20.676025069Z,-13199.0,MARK,a1_forged_sync_r3_ON_inj_end
+    [dry] would: lab.sh mark a1_forged_sync_r3_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.680077520Z,-13199.0,MARK,a1_forged_sync_r3_ON_end
+    [dry] would: lab.sh mark a1_forged_sync_r3_ON_end attack
+2026-12-11T07:09:20.684353768Z,-13199.0,TRIAL_END,a1_forged_sync_r3_ON
+--- [22/25] a3_flood_r3_ON  anchor=+13860s ---
+2026-12-11T07:09:20.700149884Z,-13859.0,TRIAL_START,a3_flood_r3_ON base=a3_flood arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:20.704122999Z,-13859.0,MARK,a3_flood_r3_ON_start
+    [dry] would: lab.sh mark a3_flood_r3_ON_start attack
+2026-12-11T07:09:20.707900620Z,-13859.0,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.711737826Z,-13859.0,MARK,a3_flood_r3_ON_inj_start
+    [dry] would: lab.sh mark a3_flood_r3_ON_inj_start attack
+2026-12-11T07:09:20.715501605Z,-13859.0,MARK,a3_flood_r3_ON_inj_end
+    [dry] would: lab.sh mark a3_flood_r3_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.719338278Z,-13859.0,MARK,a3_flood_r3_ON_end
+    [dry] would: lab.sh mark a3_flood_r3_ON_end attack
+2026-12-11T07:09:20.723962683Z,-13859.0,TRIAL_END,a3_flood_r3_ON
+--- [23/25] a1_forged_sync_r3_OFF  anchor=+14520s ---
+2026-12-11T07:09:20.747496734Z,-14519.0,TRIAL_START,a1_forged_sync_r3_OFF base=a1_forged_sync arm=OFF class=attack role=slave run=run2
+2026-12-11T07:09:20.753851840Z,-14518.9,MARK,a1_forged_sync_r3_OFF_start
+    [dry] would: lab.sh mark a1_forged_sync_r3_OFF_start attack
+2026-12-11T07:09:20.759040882Z,-14518.9,HEALER_START,arm=OFF mode=observe run=run2
+    [dry] would start healer --mode observe
+2026-12-11T07:09:20.764389053Z,-14518.9,MARK,a1_forged_sync_r3_OFF_inj_start
+    [dry] would: lab.sh mark a1_forged_sync_r3_OFF_inj_start attack
+2026-12-11T07:09:20.769214079Z,-14518.9,MARK,a1_forged_sync_r3_OFF_inj_end
+    [dry] would: lab.sh mark a1_forged_sync_r3_OFF_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.773596590Z,-14518.9,MARK,a1_forged_sync_r3_OFF_end
+    [dry] would: lab.sh mark a1_forged_sync_r3_OFF_end attack
+2026-12-11T07:09:20.778110147Z,-14518.9,TRIAL_END,a1_forged_sync_r3_OFF
+--- [24/25] a2_fake_gm_r3_ON  anchor=+15180s ---
+2026-12-11T07:09:20.792899350Z,-15178.9,TRIAL_START,a2_fake_gm_r3_ON base=a2_fake_gm arm=ON class=attack role=slave run=run2
+2026-12-11T07:09:20.797923606Z,-15178.9,MARK,a2_fake_gm_r3_ON_start
+    [dry] would: lab.sh mark a2_fake_gm_r3_ON_start attack
+2026-12-11T07:09:20.802596016Z,-15178.9,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.807432618Z,-15178.9,MARK,a2_fake_gm_r3_ON_inj_start
+    [dry] would: lab.sh mark a2_fake_gm_r3_ON_inj_start attack
+2026-12-11T07:09:20.812567673Z,-15178.9,MARK,a2_fake_gm_r3_ON_inj_end
+    [dry] would: lab.sh mark a2_fake_gm_r3_ON_inj_end attack
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.817721608Z,-15178.9,MARK,a2_fake_gm_r3_ON_end
+    [dry] would: lab.sh mark a2_fake_gm_r3_ON_end attack
+2026-12-11T07:09:20.822514696Z,-15178.9,TRIAL_END,a2_fake_gm_r3_ON
+--- [25/25] null_switch_r3_ON  anchor=+15840s ---
+2026-12-11T07:09:20.840364569Z,-15838.9,TRIAL_START,null_switch_r3_ON base=null_switch arm=ON class=control role=slave run=run2
+2026-12-11T07:09:20.845152051Z,-15838.9,MARK,null_switch_r3_ON_start
+    [dry] would: lab.sh mark null_switch_r3_ON_start control
+2026-12-11T07:09:20.849310605Z,-15838.8,HEALER_START,arm=ON mode=act run=run2
+    [dry] would start healer --mode act
+2026-12-11T07:09:20.853436723Z,-15838.8,MARK,null_switch_r3_ON_inj_start
+    [dry] would: lab.sh mark null_switch_r3_ON_inj_start control
+2026-12-11T07:09:20.857992100Z,-15838.8,MARK,null_switch_r3_ON_inj_end
+    [dry] would: lab.sh mark null_switch_r3_ON_inj_end control
+    [dry] would stop healer + xdp-filter unload
+2026-12-11T07:09:20.862401198Z,-15838.8,MARK,null_switch_r3_ON_end
+    [dry] would: lab.sh mark null_switch_r3_ON_end control
+2026-12-11T07:09:20.866909833Z,-15838.8,TRIAL_END,null_switch_r3_ON
+=== RUN2 healer block DONE (25 trials) ===

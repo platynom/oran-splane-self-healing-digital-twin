@@ -1,0 +1,14 @@
+DELAY_ASYM b2_cpu_stress_r1_ON segs 3
+DELAY_ASYM b2_cpu_stress_r2_ON segs 3
+DELAY_ASYM null_switch_r1_ON segs 3
+DELAY_ASYM null_switch_r2_ON segs 3
+DELAY_ASYM null_switch_r3_ON segs 3
+INS_RAMP b2_cpu_stress_r1_ON segs 3
+INS_RAMP b2_cpu_stress_r2_ON segs 3
+INS_RAMP null_switch_r1_ON segs 3
+INS_RAMP null_switch_r2_ON segs 3
+INS_RAMP null_switch_r3_ON segs 3
+               n  rule_ATT  mtf_ATT  owl_ATT  servo_peak
+variant                                                 
+DELAY_ASYM  15.0       0.0      0.0      0.0    130168.0
+INS_RAMP    15.0       0.0      0.0      0.0    129508.0

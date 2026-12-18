@@ -1,0 +1,12 @@
+                                        owl_plain owl_asym
+cls            poison   memory                            
+a1_forged_sync thin1    clean memory          9/9      9/9
+                        poisoned memory       9/9      9/9
+               thin10   clean memory          9/9      9/9
+                        poisoned memory       9/9      9/9
+a2_fake_gm     thin1    clean memory          9/9      9/9
+                        poisoned memory       9/9      9/9
+a3_flood       spoofmac clean memory          9/9      9/9
+                        poisoned memory       0/9      9/9
+c3_wholesecond thin5    clean memory          9/9      9/9
+                        poisoned memory       9/9      9/9
